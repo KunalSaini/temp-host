@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" pathid="#pathid" short-name="SHORTNAME"><script xmlns=""/>
+  <g data-filter="POINTFILTER" network-filter="NETWORKFILTER" class="bas-floor-graphics-display-point" id="pointGroup_">
+      <text id="label_" class="graphics-point-label" x="19.8955" y="16.7183" fill="#000000" font-size="18px" font-family="Arial">POINTNAME</text>
+      <text id="value_" class="graphics-point-value" x="19.8955" y="36.7183" fill="#000000" font-size="18px" font-family="Arial">
+        ????
+      </text>
+    <text id="notFound_" class="graphics-point-notfound" x="19.8955" y="36.7183" fill="#000000" font-size="18px" font-family="Arial">
+     ERRORTEXT
+    </text>
+      <image id="override_" x="0" y="22" width="18" height="18" class="graphics-point-override" xlink:href="img/Clock.png" display="none"/>
+  </g>
+</svg>

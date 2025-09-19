@@ -1,0 +1,28 @@
+[
+  {
+    "id": "energy",
+    "name": "Energy Dashboard",
+    "description": "A dashboard for energy consumption and savings.",
+    "version": "1.0.0",
+    "vendor": "Johnson Controls",
+    "type": "hosted",
+    "capabilities": ["apps.energy.enabled"],
+    "privileges": ["isHasMarsReportAccess"],
+    "license": {
+      "url": "/apps/energy/capabilities",
+      "attributeName": "energy.isLicensed"
+    },
+    "hostTypes": ["online"],
+    "menu": {
+      "group": "Apps",
+      "position": 0,
+      "title": "EnergyDashboardReporting",
+      "path": "/apps/energy",
+      "icon": "fas fa-leaf fa-fw",
+      "testId": "menu-item-energy-dashboard"
+    },
+    "page": {
+      "title": "EnergyDashboardReporting"
+    }
+  }
+]

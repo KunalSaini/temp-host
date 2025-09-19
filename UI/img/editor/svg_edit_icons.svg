@@ -1,0 +1,1953 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- All images created with SVG-edit - http://svg-edit.googlecode.com/ -->
+
+  <g id="logo">
+    <svg viewBox="0 0 478 472" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="svg_5" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffffe0" stop-opacity="1"/>
+          <stop offset="1" stop-color="#edc39c" stop-opacity="1"/>
+        </linearGradient>
+        <linearGradient id="svg_10" x1="0.57031" y1="0.78125" x2="0.28906" y2="0.41406">
+          <stop offset="0" stop-color="#ff7f00" stop-opacity="1"/>
+          <stop offset="1" stop-color="#ffff00"/>
+        </linearGradient>
+        <linearGradient id="svg_18" x1="0.37891" y1="0.35938" x2="1" y2="1">
+          <stop offset="0" stop-color="#e0e0e0" stop-opacity="1"/>
+          <stop offset="1" stop-color="#666666" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <path d="m68.82031,270.04688l-22,-33l17,-35l34,2l25,15l7,-35l28,-16l25,12l100,102l21,23l-15,35l-36,9l20,49l-31,24l-49,-17l-1,31l-33,21l-31,-19l-13,-35l-30,21l-30,-9l-5,-35l16,-31l-32,-6l-15,-19l3,-36l47,-18z" id="svg_19" fill="#ffffff"/>
+        <path fill="#1a171a" fill-rule="nonzero" id="path2902" d="m158.96452,155.03685c-25.02071,0 -45.37077,20.35121 -45.37077,45.3775c0,0.72217 0.01794,1.4399 0.0471,2.15645c-0.49339,-0.53604 -0.99355,-1.06085 -1.50603,-1.58452c-8.56077,-8.55519 -19.95982,-13.28413 -32.07432,-13.28413c-12.12122,0 -23.52027,4.72334 -32.08778,13.29646c-17.69347,17.69464 -17.69347,46.4619 0,64.17445c0.51809,0.51697 1.0485,1.0126 1.59015,1.50601c-0.72891,-0.03586 -1.45782,-0.04822 -2.19234,-0.04822c-25.02071,0 -45.37189,20.35117 -45.37189,45.37747c0,25.01398 20.35119,45.36517 45.37189,45.36517c0.72891,0 1.45221,-0.01236 2.1744,-0.04828c-0.5293,0.48221 -1.05412,0.98801 -1.56547,1.49368c-17.70021,17.68906 -17.70021,46.48654 -0.00628,64.18677c8.57872,8.56747 19.96655,13.2785 32.08778,13.2785c12.1145,0 23.5012,-4.71103 32.07433,-13.2785c0.51247,-0.51694 1.01823,-1.04849 1.50603,-1.57895c-0.02915,0.71213 -0.04709,1.44669 -0.04709,2.15759c0,25.01511 20.35007,45.37747 45.37077,45.37747c25.01398,0 45.37079,-20.3624 45.37079,-45.37747c0,-0.7222 -0.01689,-1.44553 -0.05266,-2.18112c0.48105,0.52933 0.97562,1.04849 1.48697,1.56662c8.57982,8.57977 19.97775,13.2908 32.1057,13.2908c12.11003,0 23.51358,-4.71103 32.0687,-13.2785c17.68906,-17.70013 17.68906,-46.48538 0,-64.17441c-0.50577,-0.4946 -1.01141,-1.00034 -1.54306,-1.48248c0.69983,0.03592 1.42316,0.04828 2.16992,0.04828c25.01514,0 45.35284,-20.35123 45.35284,-45.36517c0,-25.02631 -20.33774,-45.37747 -45.35284,-45.37747c-0.74683,0 -1.47009,0.01236 -2.19345,0.04822c0.53152,-0.49341 1.06082,-0.98904 1.59128,-1.50601c8.55521,-8.55521 13.2785,-19.94186 13.2785,-32.07545c0,-12.12793 -4.72336,-23.52028 -13.30319,-32.0934c-8.55515,-8.56076 -19.95866,-13.2841 -32.0687,-13.2841c-12.12122,0 -23.52025,4.72334 -32.08777,13.2841c-0.51137,0.5181 -1.01822,1.04851 -1.5049,1.57895c0.03586,-0.72331 0.05266,-1.43991 0.05266,-2.16881c0,-25.02629 -20.35681,-45.3775 -45.37079,-45.3775m0,20.71901c13.61607,0 24.65851,11.03122 24.65851,24.65849c0,6.62749 -2.651,12.62137 -6.9101,17.04979l0,51.67419l36.53975,-36.53523c0.12001,-6.14418 2.48277,-12.24686 7.18146,-16.94667c4.81305,-4.81305 11.12094,-7.22409 17.44116,-7.22409c6.30228,0 12.61577,2.41104 17.43552,7.22409c9.62166,9.63287 9.62166,25.24948 0,34.87669c-4.69977,4.68634 -10.80803,7.04915 -16.95334,7.18147l-36.5341,36.53305l51.66742,0c4.42841,-4.25351 10.42905,-6.90451 17.08008,-6.90451c13.59137,0 24.62933,11.03799 24.62933,24.66525c0,13.61606 -11.03796,24.66519 -24.62933,24.66519c-6.65106,0 -12.65167,-2.66333 -17.08008,-6.91681l-51.64836,0l36.50273,36.50946c6.16995,0.14465 12.26587,2.50522 16.96568,7.20618c9.6216,9.61487 9.6216,25.23151 0,34.85757c-4.80856,4.81979 -11.13327,7.22974 -17.43556,7.22974c-6.32019,0 -12.63371,-2.40991 -17.44786,-7.22974c-4.68074,-4.68744 -7.04802,-10.79572 -7.17473,-16.94098l-36.53975,-36.53415l0,51.66742c4.25908,4.44635 6.9101,10.43466 6.9101,17.0621c0,13.62729 -11.04243,24.66415 -24.65851,24.66415c-13.62166,0 -24.65848,-11.0369 -24.65848,-24.66415c0,-6.62744 2.64539,-12.61575 6.90335,-17.0621l0,-51.66742l-36.53864,36.54648c-0.12672,6.14413 -2.48838,12.26477 -7.18147,16.94098c-4.81416,4.81873 -11.12206,7.22974 -17.42882,7.22974c-6.31461,0 -12.6225,-2.41101 -17.43555,-7.22974c-9.63284,-9.62833 -9.63284,-25.24277 0,-34.8699c4.68073,-4.67627 10.79012,-7.05026 16.94101,-7.18262l36.533,-36.53302l-51.66632,0c-4.44075,4.25348 -10.42902,6.91681 -17.06211,6.91681c-13.61606,0 -24.65288,-11.04913 -24.65288,-24.66519c0,-13.62726 11.03682,-24.66525 24.65288,-24.66525c6.63309,0 12.62136,2.651 17.06211,6.90451l51.68537,0l-36.55208,-36.54538c-6.14527,-0.12 -12.25354,-2.49403 -16.94775,-7.19377c-9.62611,-9.61493 -9.62611,-25.23715 0,-34.86441c4.81419,-4.81305 11.12769,-7.22406 17.44228,-7.22406c6.30676,0 12.61465,2.41101 17.42883,7.22406c4.69978,4.69307 7.06034,10.80246 7.18144,16.94777l36.5386,36.53299l0,-51.66074c-4.25795,-4.42841 -6.90334,-10.42229 -6.90334,-17.04979c0,-13.62726 11.03682,-24.65848 24.65848,-24.65848"/>
+        <path d="m188.82031,210.04688l16,-47l155,-148l107,100l-158,156.99999l-44,12l-76,-74z" id="svg_6" fill="url(#svg_10)" stroke="none"/>
+        <path d="m335.57031,40.29688c-11.5,39.75 55.5,115.25 109.25,98.75l21,-20.99999l-103,-101l-27.25,23.25z" id="svg_11" fill="url(#svg_18)" stroke="none"/>
+        <rect x="272.80404" y="20.76382" width="42.35197" height="232.66835" id="svg_13" fill="#ffffff" stroke="none" transform="rotate(45.9094, 293.98, 137.1)" opacity="0.4"/>
+        <rect x="282.80404" y="22.76382" width="14" height="232.66835" fill="#ffffff" stroke="none" transform="rotate(45.9094, 289.805, 139.1)" opacity="0.4" id="svg_14"/>
+        <ellipse cx="415.13312" cy="64.38066" id="svg_12" fill="#ea7598" stroke="none" rx="67.79251" ry="34.82026" transform="rotate(39.4735, 415.133, 64.379)"/>
+        <path d="m212.07031,166.04688c-8.5,47 36.25,103.75 99.25,96.75l-152.5,53.25l53.25,-150z" id="svg_4" fill="url(#svg_5)" stroke="none"/>
+        <path d="m181.32031,242.54688c0.5,20.5 26.75,45 46.75,48.5l-66.25,20l19.5,-68.5z" id="svg_3" fill="#27382f" stroke="none"/>
+      </g>
+      <g>
+        <path d="m152.82031,317.04688l51,-152l157,-153c40,-12.00001 118,48 105,105l-157,152.99999l-156,47z" id="svg_1" fill="none" stroke="#800000" stroke-width="17"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="select">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<path fill="#566072" d="M5.5,1.141c4.346,4.017,8.861,8.131,13,12.185c-2.087,0.155-4.104,0.385-6.221,0.511
+	c1.166,2.675,2.396,5.284,3.568,7.953c-0.812,0.359-1.561,0.784-2.447,1.071c-1.09-2.698-2.268-5.313-3.416-7.953
+	c-0.717,0.578-1.5,1.311-2.241,2.039C7,17.674,6.268,18.461,5.5,18.985C5.5,13.036,5.5,7.089,5.5,1.141z"/>
+</svg>
+  </g>
+
+  <!--<g id="select">
+	<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	  <path stroke="#ffffff" fill="#000000" id="svg_13" d="M199,340.031c85.23,78.77,173.851,159.484,255,239
+		c-40.943,3.057-80.471,7.529-122,10c22.868,52.464,47.021,103.646,70,156c-15.929,7.071-30.611,15.389-48,21
+		c-21.408-52.925-44.489-104.178-67-156c-14.078,11.36-29.417,25.706-44,40c-14.582,14.292-28.924,29.717-44,40
+		C199,573.364,199,456.699,199,340.031z"/>
+	</svg>
+</g>-->
+
+  <g id="select_node">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <circle stroke="#0000ff" fill="#00ffff" id="svg_44" r="3.87891" cy="5.3" cx="8.7" stroke-width="1.5"/>
+      <path d="m9.18161,5.6695l0.07763,15.16198l3.41588,-2.33775l2.71718,5.00947l4.34748,-2.33775l-3.41587,-4.27474l4.73565,-0.33397l-11.87794,-10.88723z" id="svg_13" fill="#000000" stroke="#ffffff"/>
+    </svg>
+  </g>
+
+  <g id="square">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="0.975" y="4.091" fill="#566072" width="15.818" height="15.818"/>
+</svg>
+  </g>
+
+  <!--<g id="square">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient id="svg_2" x1="0.36328" y1="0.10156" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+          <stop offset="1" stop-color="#3b7e9b" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect x="1.5" y="1.5" width="20" height="20" id="svg_1" fill="url(#svg_2)" stroke="#000000"/>
+    </svg>
+  </g>-->
+
+
+  <g id="rect">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="0.806" y="6.565" fill="#566072" width="22.389" height="10.869"/>
+</svg>
+  </g>
+
+  <!--<g id="rect">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient y2="1" x2="1" y1="0.10156" x1="0.36328" id="svg_2">
+          <stop stop-opacity="1" stop-color="#ffffff" offset="0"/>
+          <stop stop-opacity="1" stop-color="#3b7e9b" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect transform="matrix(1, 0, 0, 1, 0, 0)" stroke="#000000" fill="url(#svg_2)" id="svg_1" height="12" width="20" y="5.5" x="1.5"/>
+    </svg>
+  </g>-->
+
+
+  <g id="fh_rect">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+       width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M11.832,11.447c0.859,0.86,1.557-0.552,2.012-1.006
+		c1.766-1.766,3.736-3.58,5.325-5.297h-1.322C15.812,7.27,13.332,9.276,11.832,11.447z"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M13.843,14.716c-1.333-0.972-2.217-2.393-3.52-3.395
+		c1.859-2.203,3.967-4.156,6.008-6.178H0.35v15.043h20.97v-12.8c-0.441,0.382-0.889,0.741-1.065,0.917
+		C18.16,10.399,15.678,13.063,13.843,14.716z M7.809,17.482c-0.214,0.046-0.237-0.098-0.252-0.252
+		c0.857-1.574,1.484-3.378,2.263-5.029c0.938,0.995,2.475,2.043,2.891,3.143C10.994,15.974,9.355,16.681,7.809,17.482z"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M21.512,1.389c-0.377,0-0.754,0-1.131,0
+		c-0.168,0.209-0.559,0.195-0.754,0.377c0.561,1.331,2.416,2.441,3.395,3.772c0.301-0.16,0.512-0.41,0.503-0.88
+		c0.042,0,0.084,0,0.126,0c0-0.377,0-0.754,0-1.131c0-0.713,0-1.425,0-2.137C22.937,1.389,22.225,1.389,21.512,1.389z"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M20.632,4.532c-0.845-0.845-1.35-1.535-1.886-1.886
+		c-0.78,0.858-1.592,1.683-2.415,2.497h1.515c0.312-0.326,0.615-0.655,0.9-0.989c0.331,0.13,0.424,0.499,0.754,0.629
+		c-0.107,0.119-0.222,0.24-0.333,0.36h2.152v2.244c0.547-0.474,1.082-0.982,1.072-1.221C22.377,5.805,21.001,4.901,20.632,4.532z"/>
+</g>
+</svg>
+  </g>
+
+  <!--<g id="fh_rect">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+      <defs>
+        <linearGradient y2="1" x2="1" y1="0.10156" x1="0.36328" id="svg_2">
+
+          <stop stop-opacity="1" stop-color="#ffffff" offset="0"/>
+          <stop stop-opacity="1" stop-color="#3b7e9b" offset="1"/>
+        </linearGradient>
+        <linearGradient y2="0.3945" x2="0.6132" y1="0.1093" x1="0.3046" id="svg_9">
+          <stop stop-opacity="1" stop-color="#f9d225" offset="0"/>
+          <stop stop-opacity="1" stop-color="#bf5f00" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect stroke="#000000" stroke-width="2" fill="url(#svg_2)" id="svg_1" height="50" width="50" y="0.75" x="1.25"/>
+      <path stroke-width="2" stroke="#000000" fill="url(#svg_9)" id="svg_2" d="m31.5,0l-8.75,20.25l0.75,24l16.5,-16.5l6,-12.5"/>
+      <path stroke-width="2" stroke="#000000" fill="#fce0a9" id="svg_10" d="m39.5,28.5c-2,-9.25 -10.25,-11.75 -17,-7.4375l0.4843,24.4414z"/>
+      <path id="svg_11" stroke-width="2" stroke="#000000" fill="#000000" d="m26.9318,41.1745c-0.4491,-2.3511 -2.3021,-2.9866 -3.8181,-1.8905l0.1087,6.2126z"/>
+    </svg>
+  </g>-->
+
+
+  <g id="circle">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<circle fill="#566072" cx="12" cy="12" r="11.728"/>
+</svg>
+  </g>
+
+  <g id="triangle">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<path fill="#566072" d="M1.833,22.166L12,1.833l10.166,20.333H1.833z"/>
+</svg>
+  </g>
+
+  <g id="basic_button">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="-220 418.288 24 24" enable-background="new -220 418.288 24 24" xml:space="preserve">
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="-208.002" y1="-1128.7363" x2="-208.002" y2="-1137.7407" gradientTransform="matrix(1 0 0 -1 0 -702.8477)">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="0.3367" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#C3C3C3"/>
+</linearGradient>
+<path fill="url(#SVGID_1_)" stroke="#808080" d="M-216.813,425.775h17.905c0,0,2.394-0.147,2.394,2.243s0,0.688,0,3.829
+	c0,3.139-2.394,2.92-2.394,2.92s-15.542,0-18.204,0c-2.662,0-2.371-2.877-2.371-2.877s0-0.791,0-3.603
+	C-219.482,425.478-216.813,425.775-216.813,425.775z"/>
+</svg>
+  </g>
+  
+  <!--new extended shapes-->
+  <g id="svgshapelib_altprocess">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	    width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+      <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+	    M2.38,3.94h12.24c0.595,0,1.08,0.485,1.08,1.08v6.959c0,0.595-0.485,1.08-1.08,1.08H2.38c-0.594,0-1.08-0.485-1.08-1.08V5.021
+	    C1.3,4.426,1.786,3.94,2.38,3.94z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_card">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+	4.642,3.94 15.7,3.94 15.7,13.06 1.3,13.06 1.3,6.35 "/>
+</svg>
+  </g>
+  <g id="svgshapelib_collate">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <g>
+	
+		  <polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+		  8.499,8.5 3.939,1.3 13.061,1.3 	"/>
+	
+		  <polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+		  8.499,8.5 3.939,15.699 13.061,15.699 	"/>
+    </g>
+    </svg>
+  </g>
+  <g id="svgshapelib_connector">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M8.5,15.727c3.981,0,7.227-3.246,7.227-7.227c0-3.979-3.246-7.226-7.227-7.226c-3.979,0-7.226,3.247-7.226,7.226
+    	C1.274,12.48,4.52,15.727,8.5,15.727z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_delay">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M11.277,13.061c2.47-0.013,4.525-2.082,4.525-4.618s-2.045-4.547-4.515-4.502l-10.091,0v9.12H11.277z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_data">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+	4.66,3.94 15.7,3.94 12.101,13.06 1.3,13.06 "/>
+</svg>
+  </g>
+  <g id="svgshapelib_decision">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+    	8.565,3.94 15.7,8.477 8.565,13.06 1.3,8.477 "/>
+    </svg>
+  </g>
+  <g id="svgshapelib_display">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M11.277,13.061c2.47-0.013,4.525-2.082,4.525-4.618s-2.056-4.547-4.525-4.502l-6.479,0L1.197,8.509l3.601,4.551H11.277z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_document">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M1.3,2.713h14.4v9.12c-4.8,0-10.08,5.521-14.4,0V2.713z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_manual_input">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+    	1.3,8.26 15.7,3.94 15.7,13.06 1.3,13.06 "/>
+    </svg>
+  </g>
+  <g id="svgshapelib_merge">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+    	8.5,3.674 1.06,13.326 15.94,13.326 "/>
+    </svg>
+  </g>
+  <g id="svgshapelib_or">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M8.5,15.727c3.981,0,7.227-3.246,7.227-7.227c0-3.979-3.246-7.226-7.227-7.226c-3.979,0-7.226,3.247-7.226,7.226
+    	C1.274,12.48,4.52,15.727,8.5,15.727z"/>
+    <line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" x1="8.5" y1="1.3" x2="8.5" y2="15.699"/>
+    <line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" x1="15.7" y1="8.5" x2="1.3" y2="8.5"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_punched_tape">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M1.3,3.839c4.32,6.48,7.681-4.08,14.4,0v9.12c-4.08-7.2-10.8,4.8-14.4,0V3.839z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_sequential_data_storage">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M8.393,15.706c-3.914,0.04-7.149-3.195-7.149-7.187c0-3.99,3.235-7.226,7.226-7.226c3.991,0,7.226,3.235,7.226,7.226
+    	c0,1.72-0.6,3.299-1.594,4.522l1.656,0.003v2.66L8.393,15.706z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_sort">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <g>
+    	
+    		<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+    		13.09,8.625 8.552,15.76 3.911,8.551 8.53,1.24 	"/>
+    	
+    		<line fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" x1="4.149" y1="8.575" x2="12.91" y2="8.575"/>
+    </g>
+    </svg>
+  </g>
+  <g id="svgshapelib_stored_data">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M3.485,3.94h12.24c-2.543,2.871-3.354,5.856,0,9.119c-3.92,0-8.32,0-12.24,0C0.482,9.902,0.594,6.867,3.485,3.94z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_terminator">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+    	M5.86,3.94h5.28c2.508,0,4.56,2.052,4.56,4.56l0,0c0,2.508-2.052,4.56-4.56,4.56H5.86C3.352,13.06,1.3,11.008,1.3,8.5l0,0
+    	C1.3,5.992,3.352,3.94,5.86,3.94z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_direct_access_storage">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <g>
+    	<path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M11.68,1.12c0.862,0,1.562,3.304,1.562,7.38
+    		c0,4.076-0.699,7.38-1.562,7.38c-0.861,0-1.561-3.304-1.561-7.38C10.119,4.424,10.818,1.12,11.68,1.12z M11.561,1.12H5.32
+    		c-0.861,0-1.56,3.304-1.56,7.38c0,4.075,0.699,7.38,1.56,7.38h6.241"/>
+    </g>
+    </svg>
+  </g>
+  <g id="svgshapelib_extract">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M8.5,13.326L1.06,3.674h14.879L8.5,13.326z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_internal_storage">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M1.3,3.94h14.4v9.121H1.3V3.94z M2.02,3.94
+    	h12.96v9.121H2.02V3.94z M1.54,8.5h13.92"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_magnetic_disk">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M8.5,6.88c4.064,0,7.38-0.7,7.38-1.56
+    	c0-0.86-3.315-1.56-7.38-1.56c-4.064,0-7.38,0.701-7.38,1.56C1.12,6.179,4.436,6.88,8.5,6.88z M1.12,5.44v6.24
+    	c0,0.861,3.304,1.561,7.38,1.561s7.38-0.698,7.38-1.561V5.44"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_manual_operation">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M1.3,3.94h14.4l-3.599,9.121H4.66L1.3,3.94z"
+    	/>
+    </svg>
+  </g>
+  <g id="svgshapelib_multidocument">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+         width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="#FFFFFF" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M4.028,2.339h11.753v7.442
+    	c-3.918,0-8.229,4.506-11.753,0V2.339z M2.745,3.777h11.753v7.444c-3.917,0-8.227,4.504-11.753,0V3.777z M1.219,5.215h11.754v7.444
+    	c-3.918,0-8.229,4.505-11.754,0V5.215z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_off_page_connector">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M8.5,15.404l3.693-2.637l3.692-2.638
+    	l-1.409-4.268l-1.412-4.267H8.5H3.936L2.525,5.862L1.114,10.13l3.693,2.638L8.5,15.404z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_predefined_process">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M1.3,3.94h14.4v9.121H1.3V3.94z M2.86,3.94
+    	h11.281v9.121H2.86V3.94z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_preparation">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M8.5,1.017l3.607,1.871l3.61,1.871V8.5v3.741
+    	l-3.61,1.87L8.5,15.982l-3.609-1.871l-3.609-1.87V8.5V4.759l3.609-1.871L8.5,1.017z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_process">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M1.3,3.94h14.4v9.121H1.3V3.94z"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_swimming_junction">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+    	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+    <path fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="M8.5,15.727c3.98,0,7.227-3.246,7.227-7.227
+    	c0-3.979-3.246-7.226-7.227-7.226c-3.979,0-7.226,3.247-7.226,7.226C1.274,12.48,4.52,15.727,8.5,15.727z M13.592,3.409
+    	L3.409,13.592 M13.592,13.592L3.409,3.409"/>
+    </svg>
+  </g>
+  <g id="svgshapelib_curveddown">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M9.705,6.179l-0.006,3.999H6.937l3.817,5.28l3.742-5.28h-2.645
+	l0.002-4.003c-0.004-2.553-2.086-4.633-4.67-4.633c-2.585,0-4.68,2.095-4.68,4.68h2.16c0-1.392,1.128-2.521,2.52-2.521
+	S9.703,4.83,9.705,6.179z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_curvedleft">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M10.821,7.294l-4,0.007v2.762L1.542,6.246l5.279-3.743v2.645
+	l4.004-0.002c2.553,0.004,4.633,2.085,4.633,4.67c0,2.584-2.095,4.68-4.68,4.68v-2.16c1.392,0,2.52-1.129,2.52-2.52
+	C13.298,8.424,12.17,7.296,10.821,7.294z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_curvedright">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M6.179,7.294l3.999,0.007v2.762l5.28-3.816l-5.28-3.743v2.645
+	L6.175,5.146c-2.553,0.004-4.633,2.085-4.633,4.67c0,2.584,2.095,4.68,4.68,4.68v-2.16c-1.392,0-2.52-1.129-2.52-2.52
+	C3.702,8.424,4.83,7.296,6.179,7.294z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_curvedup">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M9.705,10.821l-0.006-4H6.937l3.817-5.279l3.742,5.279h-2.645
+	l0.002,4.004c-0.004,2.553-2.086,4.633-4.67,4.633c-2.585,0-4.68-2.095-4.68-4.68h2.16c0,1.392,1.128,2.52,2.52,2.52
+	S9.703,12.17,9.705,10.821z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_downarrow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M6.4,1.3v9.12H3.64l4.943,5.28l4.776-5.28h-2.639V1.3H6.4z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_flow1">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+	M1.15,3.94h11.129l3.57,4.542l-3.57,4.577c-3.919,0-7.209,0-11.129,0l3.63-4.547L1.15,3.94z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_flow2">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+	M1.15,3.94h11.129l3.57,4.542l-3.57,4.577c-3.919,0-7.209,0-11.129,0V8.513V3.94z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_flow3">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5" stroke-miterlimit="2.6131" d="
+	M0.985,2.11h9.149l0.01,5.295l2.403,0.004l0.009-2.657l3.458,3.641l-3.384,3.825l-0.008-2.642l-2.468,0.003l-0.006,5.311
+	c-3.92,0-5.244,0-9.164,0V8.423V2.11z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_leftarrow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M15.7,6.4H6.58V3.64L1.3,8.583l5.28,4.776v-2.639h9.12V6.4z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_leftelbow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M14.955,14.572l0.021-9.517H7.305V2.409L2.024,6.152l5.281,3.819V7.432l5.257,0.016l0.028,7.143
+	L14.955,14.572z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_leftelbowcombo">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M13.732,3.596l-0.002,7.167h2.645l-3.743,5.279l-3.817-5.279h2.539l0.015-4.781L5.904,5.979v2.537
+	L0.625,4.699l5.279-3.742v2.645L13.732,3.596z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_rightarrow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M1.3,6.4h9.12V3.64l5.28,4.943l-5.28,4.776v-2.639H1.3V6.4z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_rightelbow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M2.045,14.572l-0.02-9.517h7.67V2.409l5.279,3.743L9.695,9.971V7.432L4.438,7.448l-0.029,7.143L2.045,14.572z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_rightelbowcombo">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M3.268,3.596l0.002,7.167H0.625l3.743,5.279l3.817-5.279H5.647L5.632,5.983l5.464-0.004v2.537l5.279-3.817
+	l-5.279-3.742v2.645L3.268,3.596z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_uparrow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M6.4,15.7V6.58H3.64L8.583,1.3l4.776,5.28h-2.639v9.12H6.4z"/>
+</svg>
+  </g>
+  <g id="svgshapelib_bidirectionalarrow">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="17px" height="17px" viewBox="0 0 17 17" enable-background="new 0 0 17 17" xml:space="preserve">
+<path fill="#566072" d="M10.721,13.359v-2.639H9.939H8.16H6.479v2.639l-5.28-4.776l5.28-4.943V6.4H8.16h1.779h0.781V3.64L16,8.583
+	L10.721,13.359z"/>
+</svg>
+  </g>
+  
+  <!--<g id="circle">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 54">
+      <defs>
+        <linearGradient y2="1.0" x2="1.0" y1="0.1875" x1="0.171875" id="svg_4">
+          <stop stop-opacity="1" stop-color="#ffffff" offset="0.0"/>
+          <stop stop-opacity="1" stop-color="#ff6666" offset="1.0"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <circle stroke-opacity="1" fill-opacity="1" stroke-width="2" stroke="#000000" fill="url(#svg_4)" id="svg_1" r="23" cy="27" cx="27"/>
+      </g>
+    </svg>
+  </g>-->
+
+  <g id="ellipse">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<ellipse fill="#566072" cx="12" cy="12" rx="11.646" ry="9.073"/>
+</svg>
+  </g>
+  <!--<g id="ellipse">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 54">
+      <defs>
+        <linearGradient y2="1.0" x2="1.0" y1="0.1875" x1="0.171875" id="svg_4">
+          <stop stop-opacity="1" stop-color="#ffffff" offset="0.0"/>
+          <stop stop-opacity="1" stop-color="#ff6666" offset="1.0"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <ellipse stroke-opacity="1" fill-opacity="1" stroke-width="2" stroke="#000000" fill="url(#svg_4)" id="svg_1" rx="23" ry="15" cy="27" cx="27"/>
+      </g>
+    </svg>
+  </g>-->
+
+  <g id="fh_ellipse">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+       width="20px" height="20px" viewBox="0 0 20 20" enable-background="new 0 0 20 20" xml:space="preserve">
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M14.027,9.087c-0.735-0.536-1.222-1.319-1.939-1.87
+		c0.244-0.289,0.497-0.568,0.754-0.843c-1.008-0.196-2.1-0.308-3.246-0.308c-4.984,0-9.024,2.037-9.024,4.551
+		s4.04,4.551,9.024,4.551c4.984,0,9.024-2.037,9.024-4.551c0-1.295-1.077-2.46-2.798-3.288C15.18,7.983,14.555,8.611,14.027,9.087z
+		 M10.702,10.611c-0.118,0.026-0.131-0.054-0.138-0.138c0.472-0.867,0.817-1.861,1.246-2.771c0.517,0.548,1.364,1.126,1.593,1.731
+		C12.457,9.78,11.554,10.17,10.702,10.611z"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M14.027,6.732c0.02-0.02,0.04-0.04,0.06-0.059
+		c-0.182-0.053-0.37-0.101-0.56-0.148c-0.221,0.251-0.429,0.504-0.608,0.762C13.392,7.76,13.777,6.982,14.027,6.732z"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M18.252,1.745c-0.208,0-0.416,0-0.623,0
+		c-0.092,0.116-0.308,0.108-0.415,0.208c0.309,0.733,1.331,1.345,1.87,2.078c0.166-0.088,0.282-0.226,0.277-0.485
+		c0.023,0,0.046,0,0.069,0c0-0.208,0-0.416,0-0.623c0-0.392,0-0.785,0-1.178C19.037,1.745,18.644,1.745,18.252,1.745z"/>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M18.737,4.377c-0.009-0.199-0.766-0.697-0.97-0.9
+		c-0.466-0.465-0.744-0.845-1.039-1.039c-1.242,1.366-2.629,2.587-3.887,3.936c0.234,0.046,0.462,0.096,0.685,0.151
+		c0.959-1.092,2.239-2.134,3.202-3.256c0.182,0.072,0.233,0.275,0.415,0.346c-0.886,0.984-2.031,2.035-3.057,3.057
+		c0.631,0.183,1.213,0.403,1.735,0.655c0.587-0.599,1.186-1.222,1.737-1.773C17.776,5.338,18.747,4.614,18.737,4.377z"/>
+</g>
+</svg>
+  </g>
+
+  <!--<g id="fh_ellipse">
+    <svg viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_9" x1="0.3046" y1="0.1093" x2="0.6132" y2="0.3945">
+          <stop offset="0" stop-color="#f9d225" stop-opacity="1"/>
+          <stop offset="1" stop-color="#bf5f00" stop-opacity="1"/>
+        </linearGradient>
+        <linearGradient id="svg_4" x1="0.17188" y1="0.1875" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+          <stop offset="1" stop-color="#ff6666" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <ellipse stroke-width="2" stroke="#000000" fill="url(#svg_4)" id="svg_1" rx="23" ry="12" cy="37" cx="27"/>
+      <path d="m31.5,0l-8.75,20.25l0.75,24l16.5,-16.5l6,-12.5" id="svg_2" fill="url(#svg_9)" stroke="#000000" stroke-width="2"/>
+      <path d="m39.5,28.5c-2,-9.25 -10.25,-11.75 -17,-7.4375l0.4843,24.4414z" id="svg_10" fill="#fce0a9" stroke="#000000" stroke-width="2"/>
+      <path d="m26.9318,41.1745c-0.4491,-2.3511 -2.3021,-2.9866 -3.8181,-1.8905l0.1087,6.2126z" fill="#000000" stroke="#000000" stroke-width="2" id="svg_11"/>
+    </svg>
+  </g>-->
+
+  <g id="pencil">
+    <svg viewBox="0 0 48 52" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_9" x1="0.3046" y1="0.1093" x2="0.6132" y2="0.3945">
+          <stop offset="0.0" stop-color="#f9d225" stop-opacity="1"/>
+          <stop offset="1.0" stop-color="#bf5f00" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <path d="M31.5,0 l-8.75,20.25 l0.75,24 l16.5,-16.5 l6,-12.5" id="svg_2" fill="url(#svg_9)" stroke="#000000" stroke-width="2" fill-opacity="1" stroke-opacity="1"/>
+      <path d="M39.5,28.5 c-2,-9.25 -10.25,-11.75 -17,-7.4375 l0.4843,24.4414z" id="svg_10" fill="#fce0a9" stroke="#000000" stroke-width="2" fill-opacity="1" stroke-opacity="1"/>
+      <path d="M26.9318,41.1745 c-0.4491,-2.3511 -2.3021,-2.9866 -3.8181,-1.8905 l0.1087,6.2126z" fill="#000000" stroke="#000000" stroke-width="2" fill-opacity="1" stroke-opacity="1" id="svg_11"/>
+      <path d="M2.3132,4.6197 c12.4998,-1.6891 10.4729,7.0945 0,21.6215 c22.9729,-4.0539 12.1620,5.4053 12.1620,13.1756 c-0.3377,4.0539 8.7836,21.9594 26.0135,-1.3513" id="svg_12" fill="none" stroke="#000000" stroke-width="2" fill-opacity="1" stroke-opacity="1"/>
+    </svg>
+  </g>
+
+
+  <g id="pen">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+      <line x1="0" y1="0" x2="24" y2="24" fill="none" stroke="#566072" stroke-width="2px"></line>
+</svg>
+  </g>
+  <!--<g id="pen">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_16" x1="0.46484" y1="0.15625" x2="0.9375" y2="0.39453">
+          <stop offset="0" stop-color="#f2feff" stop-opacity="1"/>
+          <stop offset="1" stop-color="#14609b" stop-opacity="1"/>
+        </linearGradient>
+        <linearGradient id="svg_19" x1="0.18359" y1="0.26172" x2="0.77734" y2="0.56641">
+          <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+          <stop offset="1" stop-color="#fce564" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <line x1="0.99844" y1="1.49067" x2="12.97691" y2="21.14149" id="svg_5" stroke="#000000" fill="none"/>
+      <path d="m14.05272,13.68732l-1.46451,7.52632l4.03769,-6.32571" id="svg_6" fill="#a0a0a0" stroke="#000000"/>
+      <path d="m13.61215,10.26563c-0.38567,1.05257 -0.60723,2.40261 -0.50403,3.125l4.33468,1.81452c0.46153,-0.30769 1.6129,-1.71371 1.6129,-2.52016" id="svg_7" fill="url(#svg_19)" stroke="#000000"/>
+      <path d="m16.61335,1.00028l-3.67325,8.60247l7.10285,3.47318l3.17783,-7.20549" id="svg_8" fill="url(#svg_16)" stroke="#000000"/>
+    </svg>
+  </g>-->
+
+  <g id="text">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<path fill="#566072" d="M13.258,1.063c2.208,5.407,4.563,10.666,6.775,16.067c-1.032,0-2.065,0-3.098,0
+		c-0.441-1.105-0.934-2.164-1.354-3.291c-2.323,0-4.646,0-6.97,0C7.848,14.69,7.618,16.07,7.063,17.13c-1.031,0-2.064,0-3.098,0
+		c2.281-5.396,4.629-10.729,6.969-16.067C11.71,1.063,12.484,1.063,13.258,1.063z M9.58,11.129c1.678,0,3.354,0,5.031,0
+		c-0.83-2.395-1.631-4.82-2.709-6.969C11.26,6.614,10.139,8.589,9.58,11.129z"/>
+	<path fill="#566072" d="M1.837,19.84c6.774,0,13.552,0,20.326,0c0,1.032,0,2.065,0,3.098c-6.774,0-13.552,0-20.326,0
+		C1.837,21.905,1.837,20.873,1.837,19.84z"/>
+</g>
+</svg>
+
+  </g>
+  <!--<g id="text">
+    <svg viewBox="0 0 158 128" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <text x="58" y="120" id="svg_1" fill="#000000" stroke="none" font-size="120pt" font-family="sans-serif" text-anchor="middle" fill-opacity="1" stroke-opacity="1" font-weight="bold">A</text>
+      <line x1="136" y1="7" x2="136" y2="121" id="svg_2" stroke="#000000" fill="none" fill-opacity="1" stroke-opacity="1" stroke-width="5"/>
+      <line x1="120" y1="4" x2="152" y2="4" id="svg_3" stroke="#000000" stroke-width="5" fill="none" fill-opacity="1" stroke-opacity="1"/>
+      <line x1="120" y1="124" x2="152" y2="124" stroke="#000000" stroke-width="5" fill="none" fill-opacity="1" stroke-opacity="1" id="svg_4"/>
+    </svg>
+  </g>-->
+
+  <g id="path">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+  width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<path fill="#566072" d="M20.2,16.5c0,0.2-0.1,0.4-0.3,0.5c-0.9,0.4-0.6,1-0.2,1.6c0.9,1.4,0.9,1.4-0.5,2.3c-1.3,0.8-2.7,1.6-4,2.5
+	c-0.7,0.5-1.2,0.4-1.6-0.4c-0.1-0.2-0.3-0.4-0.4-0.7c-0.3-0.5-0.6-0.8-1.2-0.4c-0.5,0.3-0.9,0.1-1.1-0.4c-0.3-0.5-0.3-0.9,0.2-1.2
+	c0.6-0.3,0.5-0.7,0.2-1.2c-0.3-0.5-0.7-0.9-1.2-1.2c-1.8-1.2-3.5-2.3-5.3-3.5c-0.6-0.4-0.9-0.9-0.9-1.6c0-3.8,0-7.6,0.1-11.4
+	c0-1.3,0.2-1.3,1.2-0.8c3.4,1.7,6.8,3.4,10.2,5.1c0.7,0.3,1,0.7,1.1,1.5c0.2,2.2,0.5,4.4,0.7,6.6c0.1,0.5,0.2,1,0.5,1.4
+	c0.3,0.5,0.6,0.7,1.2,0.4C19.4,15.2,20.2,15.8,20.2,16.5z M7.2,3.2c0,0-0.1,0.1-0.1,0.1c1.3,2.2,2.5,4.3,3.8,6.5
+	c0.3,0.5,0.4,0.9-0.2,1.3c-0.6,0.4-0.9,0-1.2-0.4C8.3,9,7.2,7.2,6,5.4C5.8,5.2,5.7,4.8,5.3,4.6c0,2.7,0,5.3,0,8c0,0.5,0.4,0.8,0.7,1
+	c1.3,0.9,2.6,1.8,3.9,2.7c0.9,0.7,2,1.2,2.6,2.3c0.2,0.4,0.6,0.4,0.9,0.2c0.9-0.6,1.8-1.1,2.7-1.7c0.4-0.3,0.5-0.6,0.2-1
+	c-0.5-0.7-0.6-1.5-0.7-2.3c-0.2-1.8-0.5-3.6-0.8-5.4c-0.1-0.6-0.1-1.2-0.7-1.6C11.9,5.7,9.6,4.5,7.2,3.2z"/>
+</svg>
+  </g>
+
+  <g id="add_subpath">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 124" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_4" x1="0.33594" y1="0.28125" x2="1" y2="1">
+          <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+          <stop offset="1" stop-color="#33a533" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <path d="m6,103l55,-87c85,33.64 -26,37.12 55,87l-110,0z" id="svg_1" fill="url(#svg_4)" stroke="#000000" stroke-width="4" stroke-dasharray="null"/>
+        <g id="svg_7">
+          <circle stroke-dasharray="null" stroke-width="5" stroke="#000000" fill="#ffffff" id="svg_6" r="22.63281" cy="88.5" cx="45.5"/>
+          <line stroke-dasharray="null" stroke-width="7" stroke="#000000" id="svg_2" y2="104.03768" x2="45.5" y1="72.96232" x1="45.5"/>
+          <line stroke-dasharray="null" stroke-width="7" stroke="#000000" id="svg_3" y2="88.5" x2="61.03768" y1="88.5" x1="29.96232"/>
+        </g>
+      </g>
+    </svg>
+  </g>
+
+  <g id="close_path">
+    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <g>
+        <path stroke="#000" stroke-width="15" fill="#ffc8c8" d="m121.5,40l-84,106l27,115l166,2l29,-111"/>
+        <line x1="240" y1="136" x2="169.5" y2="74" stroke="#A00" stroke-width="25" fill="none"/>
+        <path stroke="none" fill ="#A00" d="m158,65l31,74l-3,-50l51,-3z"/>
+        <g stroke-width="15" stroke="#00f" fill="#0ff">
+          <circle r="30" cy="41" cx="123"/>
+          <circle r="30" cy="146" cx="40"/>
+          <circle r="30" cy="260" cx="69"/>
+          <circle r="30" cy="260" cx="228"/>
+          <circle r="30" cy="148" cx="260"/>
+        </g>
+      </g>
+    </svg>
+  </g>
+
+  <g id="open_path">
+    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <g>
+        <path stroke="#000" stroke-width="15" fill="#ffc8c8" d="m123.5,38l-84,106l27,115l166,2l29,-111"/>
+        <line x1="276.5" y1="153" x2="108.5" y2="24" stroke="#000" stroke-width="10" fill="none"/>
+        <g stroke-width="15" stroke="#00f" fill="#0ff">
+          <circle r="30" cy="41" cx="123"/>
+          <circle r="30" cy="146" cx="40"/>
+          <circle r="30" cy="260" cx="69"/>
+          <circle r="30" cy="260" cx="228"/>
+          <circle r="30" cy="148" cx="260"/>
+        </g>
+        <g  stroke="#A00" stroke-width="15" fill="none">
+          <line x1="168" y1="24" x2="210" y2="150"/>
+          <line x1="210" y1="24" x2="168" y2="150"/>
+        </g>
+      </g>
+    </svg>
+  </g>
+
+
+  <g id="image">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="5.988" y="8.599" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#566072" stroke-width="1.0001" stroke-miterlimit="2.6131" width="17.47" height="12.538"/>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#566072" stroke-width="1.0001" stroke-miterlimit="2.6131" points="
+	1,8.586 17.553,3 19.441,8.599 5.988,8.599 5.988,20.135 5.01,20.465 "/>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#566072" stroke="#566072" stroke-width="0.5" stroke-miterlimit="2.6131" points="
+	8.866,18.13 13.502,16.209 16.933,11.373 20.991,18.001 "/>
+<circle fill-rule="evenodd" clip-rule="evenodd" fill="#566072" stroke="#566072" stroke-width="0.5" stroke-miterlimit="2.6131" cx="10.125" cy="12.328" r="1.49"/>
+</svg>
+  </g>
+
+  <g id="zoom">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+     width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M16.535,14.817c1.328,1.416,3,3,4.533,4.533
+		c0.46,0.46,1.202,1.068,1.269,1.692c0.101,0.938-0.659,1.562-1.45,1.511c-0.685-0.044-1.281-0.797-1.753-1.269
+		c-1.542-1.542-2.996-3.034-4.472-4.533c-1.541,1.017-3.142,1.732-5.621,1.511c-3.84-0.342-6.984-3.51-7.313-7.253
+		c-0.047-0.533-0.04-1.136,0-1.692c0.271-3.79,3.299-7.026,7.253-7.373c5.543-0.488,9.609,3.909,9.066,9.066
+		C17.883,12.556,17.348,13.698,16.535,14.817z M6.14,4.966C4.574,6.1,3.34,8.216,3.601,10.889c0.197,2.019,1.494,3.638,2.72,4.472
+		c4.111,2.799,10.426-0.151,9.851-6.044c-0.195-1.998-1.363-3.548-2.72-4.472c-0.994-0.677-2.528-1.179-4.412-0.967
+		C7.897,4.006,6.853,4.449,6.14,4.966z"/>
+</g>
+</svg>
+  </g>
+  <!--<g id="zoom">
+    <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_30" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#d3d3d3" stop-opacity="1"/>
+          <stop offset="1" stop-color="#424242" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <path d="m107.14774,101.03477l-0.64774,43.96523c5.00857,4.72089 14.00811,5.27188 19,0l-0.31667,-44.16l-9.61514,-19.84l-8.42046,20.03477z" id="svg_29" fill="url(#svg_30)" stroke="#202020" stroke-width="2" transform="rotate(-45, 116, 114)"/>
+      <circle cx="58" cy="58" r="51" id="svg_22" fill="#c0c0c0" stroke="#202020" stroke-width="5"/>
+      <circle cx="58" cy="58" r="43" id="svg_27" fill="#aaccff" stroke="none"/>
+      <path d="m15.68604,61.46511c38.13954,17.67442 48.13954,15.34883 85.11628,-0.46511c1.39536,18.60465 -19.30231,41.86047 -42.7907,40.93023c-21.6279,-0.93023 -42.7907,-21.86046 -42.32558,-40.46511z" id="svg_28" fill="#8cbaff" stroke="none"/>
+    </svg>
+  </g>-->
+
+  <g id="arrow_right">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+       width="4px" height="4px" viewBox="0 0 4 4" enable-background="new 0 0 4 4" xml:space="preserve">
+<polyline fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" points="3.277,0 3.277,3.004 0,3.004 "/>
+</svg>
+  </g>
+
+  <!--<g id="arrow_right">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 50">
+      <path stroke="#000000" fill="#000000" d="m0,0l0,50l25,-25l-25,-25z"/>
+    </svg>
+  </g>-->
+
+  <g id="arrow_right_big">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 50">
+      <path stroke="#000000" fill="#000000" d="m0,0l0,50l25,-25l-25,-25z"/>
+    </svg>
+  </g>
+
+  <g id="arrow_down">
+    <svg viewBox="0 0 50 40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <path transform="rotate(90, 26, 13)" d="m14,-12l0,50l25,-25l-25,-25z" fill="#000000" stroke="#000000"/>
+    </svg>
+  </g>
+
+  <g id="fill">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.505" y="1.524" width="22.87" height="21.476"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M16.942,7.929l-5.529-5.577l-0.799-0.829L8.723,3.379
+		C5.499,2.917,3.182,4.105,2.359,5.564C1.363,7.336,2.384,9.268,2.414,9.33c0.852,1.704,2.077,2.725,3.638,3.036
+		c0.348,0.072,0.69,0.102,1.033,0.102c1.627,0,3.254-0.69,4.491-1.399c0.33,0.235,0.738,0.374,1.171,0.374
+		c1.147,0,2.071-0.938,2.071-2.085c0-1.146-0.925-2.077-2.071-2.077c-1.141,0-2.071,0.931-2.071,2.077
+		c0,0.114,0.018,0.228,0.03,0.337c-1.243,0.708-2.882,1.374-4.335,1.081c-1.063-0.217-1.885-0.925-2.521-2.198
+		C3.842,8.566,3.212,7.347,3.771,6.363c0.462-0.834,1.681-1.369,3.542-1.568L7.024,5.085L4.353,7.768
+		c0.03,0.06,0.048,0.101,0.048,0.101c0.258,0.516,0.547,0.937,0.871,1.268l4.833-4.846c0.234-0.227,0.534-0.36,0.858-0.36
+		s0.63,0.132,0.858,0.36l5.866,5.883c0.474,0.475,0.474,1.249,0,1.723l-7.625,7.649c-0.456,0.456-1.255,0.456-1.717,0l-5.866-5.89
+		c-0.228-0.228-0.354-0.534-0.354-0.859c0-0.324,0.126-0.63,0.354-0.858l0.63-0.637c-0.36-0.373-0.678-0.817-0.967-1.327
+		l-0.811,0.817c-0.534,0.533-0.828,1.248-0.828,2.004c0,0.762,0.294,1.471,0.828,2.011l5.872,5.883
+		c0.534,0.536,1.243,0.829,1.999,0.829c0.756,0,1.465-0.293,1.999-0.829l7.625-7.648l1.603-1.591l-0.444-0.45
+		c0.84-0.456,1.213,3.375,1.213,3.375s1.171,9.148,2.215,0C24.411,5.624,17.537,7.731,16.942,7.929L16.942,7.929z M16.942,7.929"/>
+</g>
+</svg>
+  </g>
+
+  <!--<g id="fill">
+    <svg width="32" height="33" xmlns="http://www.w3.org/2000/svg">
+      <g id="svg_5">
+        <path id="svg_4" d="m17.49167,10.97621c6.9875,-0.325 12.1875,2.70833 12.13333,7.36667l-0.325,10.075c-0.75833,4.0625 -2.275,3.0875 -3.03333,0.10833l0.21667,-9.64166c-0.43333,-0.975 -1.08333,-1.625 -1.95,-1.51667" stroke-linejoin="round" stroke="#606060" fill="#c0c0c0"/>
+        <path id="svg_1" d="m2.00055,17.1309l10.72445,-10.72445l12.67445,12.13279l-3.52056,0.05389l-9.15389,9.26223l-10.72445,-10.72445z" stroke-linejoin="round" stroke="#000000" fill="#c0c0c0"/>
+        <path id="svg_3" d="m14.35,13.57621c-0.1625,-3.95417 0.86667,-11.7 -1.84167,-11.59167c-2.70833,0.10833 -2.6,2.05833 -2.16667,6.93333" stroke-linejoin="round" stroke="#000000" fill="none"/>
+        <circle id="svg_2" r="1.60938" cy="15.20121" cx="14.45833" stroke-linejoin="round" stroke="#000000" fill="none"/>
+      </g>
+    </svg>
+  </g>-->
+
+  <g id="stroke">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="0.646" y="0.563" fill="#3C3F41" width="22.792" height="22.792"/>
+<rect x="3.604" y="3.521" fill="#FFFFFF" width="16.875" height="16.875"/>
+</svg>
+  </g>
+  <!--<g id="stroke">
+    <svg width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+      <rect fill="none" stroke="#707070" stroke-width="10" x="8.625" y="8.625" width="32.75" height="32.75" id="svg_1"/>
+    </svg>
+  </g>-->
+
+  <g id="opacity">
+    <svg width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient y2="0.1" x2="0.9" y1="0.9" x1="0.1" id="svg_7">
+          <stop stop-color="#000000" offset="0"/>
+          <stop stop-opacity="0" stop-color="#000000" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect id="svg_4" height="50" width="50" y="0" x="0" fill="#ffffff"/>
+      <rect id="svg_1" height="25" width="25" y="0" x="0" fill="#a0a0a0"/>
+      <rect id="svg_2" height="25" width="25" y="25" x="25" fill="#a0a0a0"/>
+      <rect id="svg_3" height="50" width="50" y="0" x="0" stroke-width="2" stroke="url(#svg_7)" fill="url(#svg_7)"/>
+    </svg>
+  </g>
+
+  <g id="new_image">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="14px" height="14px" viewBox="0 0 14 14" enable-background="new 0 0 14 14" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M9.905,0c0.001,1.244,0.002,2.489,0.002,3.733
+	c0,0.026-0.005,0.051-0.009,0.083c-0.338,0-0.671,0-1.018,0c0-0.96,0-1.912,0-2.874c-1.614,0-3.213,0-4.829,0
+	c0,0.902,0,1.804,0,2.721c-1.008,0-2,0-3.003,0c0,2.825,0,5.637,0,8.461c1.975,0,3.944,0,5.923,0c0,0.31,0,0.607,0,0.921
+	c-0.052,0.004-0.107,0.009-0.162,0.009c-2.213,0.001-4.425,0-6.637,0.001c-0.058,0-0.115,0.006-0.173,0.009C0,9.593,0,6.122,0,2.65
+	c0.011-0.008,0.023-0.014,0.033-0.023c0.943-0.852,1.886-1.704,2.829-2.557C2.884,0.051,2.899,0.024,2.918,0
+	C5.247,0,7.576,0,9.905,0z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M8.459,13.091c-0.002-0.147-0.007-0.294-0.007-0.441
+	c-0.001-0.758-0.001-1.516-0.001-2.275c0-0.052,0-0.105,0-0.169c-1.019,0-2.021,0-3.032,0c0-0.7,0-1.388,0-2.088
+	c1.007,0,2.01,0,3.031,0c0-0.963,0-1.914,0-2.874c0.743,0,1.467,0,2.205,0c0,0.956,0,1.904,0,2.866c1.018,0,2.024,0,3.04,0
+	c0,0.699,0,1.383,0,2.087c-1.005,0-2.013,0-3.04,0c0,0.978,0,1.935,0,2.892C9.923,13.091,9.191,13.091,8.459,13.091z"/>
+</svg>
+  </g>
+  
+  <!--<g id="new_image">
+    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <rect x="2.42792" y="1.6692" width="18" height="21" id="svg_55" fill="#eaeaea" stroke="#606060"/>
+      <circle stroke="none" fill="url(#svg_9)" id="svg_65" r="6.300781" cy="7.529969" cx="17.761984"/>
+      <defs>
+        <radialGradient id="svg_9" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0.1" stop-color="#ffe500" stop-opacity="1"/>
+          <stop offset="1" stop-color="#ffff00" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+    </svg>
+  </g>-->
+
+  <g id="save">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient y2="0" x2="1" y1="0" x1="0" id="svg_41">
+          <stop stop-opacity="1" stop-color="#727272" offset="0"/>
+          <stop stop-opacity="1" stop-color="#d6d6d6" offset="1"/>
+        </linearGradient>
+        <linearGradient y2="0.875" x2="0.21484" y1="0.00391" x1="0.04297" id="svg_46">
+          <stop stop-opacity="1" stop-color="#81bbf4" offset="0"/>
+          <stop stop-opacity="1" stop-color="#376eb7" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path stroke="#202020" fill="#e0e0e0" id="svg_21" d="m1.51669,22.3458l21.13245,-0.10111l0,-6.06673l-2.62892,-9.80789l-16.27907,0.10111l-2.32558,9.20121l0.10111,6.67341z"/>
+      <rect stroke="#efefef" fill="url(#svg_41)" id="svg_32" height="4.75108" width="19.21031" y="16.58227" x="2.42667"/>
+      <path stroke="#ffffff" fill="#c0c0c0" id="svg_42" d="m4.55005,11.12235l0.70779,-2.83114l13.04348,0l0.70779,3.13448c-0.70779,2.52781 -4.04479,3.84227 -7.17897,3.84227c-2.72977,0 -6.37007,-1.41557 -7.28008,-4.1456z"/>
+      <path stroke="#285582" fill="url(#svg_46)" id="svg_45" d="m7.14286,9.74903l5.21236,5.79151l5.50193,-5.88803l-2.50965,-0.09653l0,-2.79923c0,-2.3166 -2.3166,-5.59846 -6.56371,-5.59846c-4.05405,0 -6.27413,3.37838 -6.56371,6.75676c0.48263,-1.5444 2.7027,-4.53668 4.44015,-4.44015c2.12355,-0.09653 2.79923,1.64093 2.79923,3.37838l0.09653,2.79923l-2.41313,0.09653z"/>
+    </svg>
+  </g>
+
+  <g id="export">
+    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="svg_5" x1="0.77734" y1="0.51172" x2="0.09375" y2="0.53516">
+          <stop offset="0" stop-color="#81bbf4"/>
+          <stop offset="1" stop-color="#376eb7"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <rect x="7.22599" y="1.3603" width="15.76465" height="21.51735" id="svg_55" fill="#eaeaea" stroke="#606060"/>
+        <circle fill="#31abed" stroke-width="0.5" cx="17.4206" cy="11.1278" r="4.69727" id="svg_3"/>
+        <path fill="#ffcc00" stroke-width="0.5" d="m9.67673,20.24302l7.38701,-6.80778l2.91746,6.71323" id="svg_4"/>
+        <rect fill="#ff5555" stroke-width="0.5" x="9.5385" y="2.94914" width="5.74652" height="5.74652" id="svg_2"/>
+        <path d="m6.13727,17.94236l5.77328,-4.91041l-5.86949,-5.1832l-0.09622,2.36426l-4.64805,-0.06751l-0.04665,5.54694l4.79093,-0.02342l0.09623,2.27334z" id="svg_45" fill="url(#svg_5)" stroke="#285582"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="open">
+    <svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient y2="0.91406" x2="0.65234" y1="0.14063" x1="0.42578" id="svg_76">
+          <stop stop-opacity="1" stop-color="#81bbf4" offset="0"/>
+          <stop stop-opacity="1" stop-color="#376eb7" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect x="1.65" y="3.75" width="9.8" height="16.72712" id="svg_98" fill="#c0c0c0" stroke="#606060"/>
+      <rect stroke="none" fill="#a0a0a0" id="svg_88" height="14.17459" width="6.39585" y="4.9758" x="2.89542"/>
+      <path d="m18.62576,4.54365l0,6.91443l-9.9395,0l-0.08643,-10.11236l6.828,0l3.19792,3.19793z" id="svg_99" fill="#e0e0e0" stroke="#404040"/>
+      <path d="m2.95,20.53644l1.65,-12.03644l16.2,0l-1.5,12l-16.35,0.03643z" id="svg_97" fill="url(#svg_76)" stroke="#285582"/>
+      <line fill="none" stroke="#606060" id="svg_89" y2="4.28436" x2="13.95851" y1="4.28436" x1="10.32844"/>
+      <line fill="none" stroke="#606060" id="svg_91" y2="6.53155" x2="14.82282" y1="6.53155" x1="10.32844"/>
+      <path stroke="none" fill="#ffffff" id="svg_100" d="m15.25895,1.95069l-0.00401,2.85225l2.89558,0.00004l-2.89157,-2.85229z"/>
+    </svg>
+  </g>
+
+  <g id="import">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient y2="0.875" x2="0.21484" y1="0.00391" x1="0.04297" id="svg_46_import">
+          <stop stop-opacity="1" stop-color="#81f4bb" offset="0"/>
+          <stop stop-opacity="1" stop-color="#37b76e" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect x="2.42792" y="1.6692" width="18" height="21" id="svg_55" fill="#eaeaea" stroke="#606060"/>
+      <path stroke="#285582" fill="url(#svg_46_import)" id="svg_45" d="m7.14286,12.74903l5.21236,5.79151l5.50193,-5.88803l-2.50965,-0.09653l0,-2.79923c0,-2.3166 -2.3166,-5.59846 -6.56371,-5.59846c-4.05405,0 -6.27413,3.37838 -6.56371,6.75676c0.48263,-1.5444 2.7027,-4.53668 4.44015,-4.44015c2.12355,-0.09653 2.79923,1.64093 2.79923,3.37838l0.09653,2.79923l-2.41313,0.09653z"/>
+    </svg>
+  </g>
+
+  <g id="docprops">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient y2="1" x2="1" y1="0.5" x1="1" id="svg_53">
+          <stop stop-opacity="1" stop-color="#606060" offset="0"/>
+          <stop stop-opacity="0" stop-color="#5e5e5e" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect stroke="#606060" fill="#eaeaea" id="svg_55" height="21" width="18" y="1.6692" x="2.42792"/>
+      <line fill="none" stroke="#a0a0a0" id="svg_56" y2="4.37757" x2="14.89023" y1="4.37757" x1="6.696"/>
+      <line fill="none" stroke="#a0a0a0" id="svg_57" y2="7.10804" x2="12.92026" y1="7.10804" x1="6.6948"/>
+      <line fill="none" stroke="#a0a0a0" id="svg_58" y2="9.84241" x2="15.64716" y1="9.84241" x1="6.6942"/>
+      <line fill="none" stroke="#a0a0a0" id="svg_59" y2="12.36585" x2="13.21805" y1="12.36585" x1="6.69691"/>
+      <line fill="none" stroke="#a0a0a0" id="svg_60" y2="15.06507" x2="14.43591" y1="15.06507" x1="6.69691"/>
+      <line fill="none" stroke="#a0a0a0" id="svg_61" y2="17.84241" x2="13.36979" y1="17.84241" x1="6.69691"/>
+      <g id="svg_54">
+        <path transform="rotate(-45, 12.5448, 11.7085)" stroke="none" fill="#606060" id="svg_31" d="m11.24329,8.73944l0,2.79974l2.53499,0.07777l0,-2.95528c1.78134,0.07777 2.26093,1.39987 2.12391,2.95528c-0.06851,1.63318 -1.30175,3.49967 -3.49418,3.26636c-2.19242,-0.31108 -2.87755,-1.39987 -3.15161,-2.72197c-0.27406,-1.39987 0.41108,-3.34413 1.98689,-3.4219z"/>
+        <rect opacity="0.95" transform="rotate(-45, 16.2485, 15.1732)" stroke="none" fill="url(#svg_53)" id="svg_50" height="4.85445" width="2.57974" y="12.746" x="15.04047"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="source">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55 52">
+      <text xml:space="preserve" text-anchor="middle" font-family="monospace" font-size="24" stroke="none" fill="#019191" id="svg_40" y="15" x="28.23" font-weight="bold">s</text>
+      <text xml:space="preserve" text-anchor="middle" font-family="monospace" font-size="24" stroke="none" fill="#019191" id="svg_47" y="30" x="28.23" font-weight="bold">v</text>
+      <text xml:space="preserve" text-anchor="middle" font-family="monospace" font-size="24" stroke="none" fill="#019191" id="svg_48" y="44" x="28.23" font-weight="bold">g</text>
+      <line stroke-width="3" fill="none" stroke="#aa0000" id="svg_51" y2="43" x2="16" y1="25" x1="5"/>
+      <line id="svg_62" stroke-width="3" fill="none" stroke="#aa0000" y2="8" x2="16" y1="26" x1="5"/>
+      <line id="svg_63" stroke-width="3" fill="none" stroke="#aa0000" y2="43" x2="39" y1="25" x1="50"/>
+      <line id="svg_64" stroke-width="3" fill="none" stroke="#aa0000" y2="8" x2="39" y1="26" x1="51"/>
+    </svg>
+  </g>
+
+  <g id="wireframe">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="8.542" y="8.416" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-miterlimit="10" width="13.667" height="13.667"/>
+<circle fill="none" stroke="#FFFFFF" stroke-width="2" stroke-miterlimit="10" cx="8.542" cy="8.416" r="6.833"/>
+</svg>
+  </g>
+  <!--<g id="wireframe">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <circle stroke="#000000" fill="none" id="svg_49" r="8" cy="9.5" cx="9.5"/>
+      <rect stroke="#000000" fill="none" id="svg_52" height="14" width="14" y="8.5" x="8.5"/>
+    </svg>
+  </g>-->
+
+  <g id="undo">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.833" y="0.875" width="22.104" height="22.125"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M9.657,1.727C9.414,1.624,9.131,1.684,8.942,1.879L1.105,8.352
+		c-0.259,0.263-0.259,0.703,0,0.972l7.837,6.438c0.123,0.134,0.291,0.203,0.461,0.203c0.086,0,0.173-0.017,0.254-0.051
+		c0.242-0.109,0.391-0.36,0.391-0.636V11.42c8.384,0,12.047,2.485,11.492,10.401C25.088,9.16,18.275,6.295,10.048,6.295V2.363
+		C10.048,2.087,9.899,1.835,9.657,1.727L9.657,1.727z M9.657,1.727"/>
+</g>
+</svg>
+  </g>
+  <!--<g id="undo">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_66" x1="0.04297" y1="0.00391" x2="0.21484" y2="0.875">
+          <stop offset="0" stop-color="#f7f963" stop-opacity="1"/>
+          <stop offset="1" stop-color="#d3c310" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <path transform="rotate(-90, 10.3017, 11.5526)" d="m6.70188,10.72562l6.55493,-7.13388l6.65817,7.24912l-3.79441,0.03193l0,2.72259c-0.04257,2.74017 -2.76516,5.83068 -7.81235,6.02135c-5.18575,0 -7.1226,-3.75464 -7.49302,-7.41944c0.61736,1.6754 3.14913,3.78397 5.3716,3.67918c2.71635,0.1048 4.41501,-0.61714 4.41501,-2.50184l0,-2.64901l-3.89995,0z" id="svg_45" fill="url(#svg_66)" stroke="#b7a800"/>
+    </svg>
+  </g>-->
+
+  <g id="redo">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.667" y="0.781" transform="matrix(1 -0.0013 0.0013 1 -0.0158 0.0158)" width="22.667" height="22.438"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M14.272,1.642c-0.248,0.11-0.4,0.365-0.4,0.646l0.005,3.987
+		C5.44,6.286-1.542,9.201,2.113,22.037c-0.58-8.028,3.174-10.553,11.771-10.564l0.005,3.913c0,0.28,0.153,0.534,0.401,0.645
+		c0.084,0.034,0.172,0.051,0.261,0.051c0.174,0,0.347-0.071,0.472-0.207l8.028-6.54c0.265-0.273,0.264-0.72-0.001-0.986
+		l-8.045-6.555C14.811,1.598,14.521,1.538,14.272,1.642L14.272,1.642z M14.272,1.642"/>
+</g>
+</svg>
+  </g>
+  <!--<g id="redo">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient y2="1" x2="1" y1="0" x1="1" id="svg_71">
+          <stop stop-opacity="1" stop-color="#98fc46" offset="0"/>
+          <stop stop-opacity="1" stop-color="#56aa25" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path transform="rotate(-90, 12.7299, 11.5526)" d="m9.11294,12.43144l6.54089,6.84566l6.6439,-6.95624l-3.78628,-0.03064l0,-2.61259c-0.04248,-2.62946 -2.75924,-5.5951 -7.79561,-5.77807c-5.17464,0 -7.10734,3.60294 -7.47697,7.11967c0.61604,-1.60771 3.14238,-3.63109 5.36009,-3.53053c2.71053,-0.10056 4.40555,0.59221 4.40555,2.40076l0,2.54198l-3.89159,0z" id="svg_45" fill="url(#svg_71)" stroke="#44aa00"/>
+    </svg>
+  </g>-->
+
+  <g id="clone">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<path fill="#FFFFFF" d="M21.747,16.673h-6.772c-0.609-2.284,1.729-7.159,1.729-7.159c0.396-0.824,0.623-1.771,0.623-2.78
+		c0-3.196-2.272-5.788-5.078-5.788c-2.805,0-5.078,2.592-5.078,5.788c0,1.009,0.228,1.955,0.625,2.78c0,0,2.336,4.875,1.727,7.159
+		h-6.77v4.73h18.995V16.673z M21.747,16.673"/>
+	<rect x="4.015" y="22.14" fill="#FFFFFF" width="16.468" height="1.079"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="clone">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18">
+      <defs>
+        <linearGradient y2="1" x2="1" y1="0" x1="0" id="svg_36">
+          <stop stop-opacity="1" stop-color="#f9f3de" offset="0"/>
+          <stop stop-opacity="1" stop-color="#ccbd8f" offset="1"/>
+        </linearGradient>
+        <linearGradient y2="0.80078" x2="0.42578" y1="0" x1="0" id="svg_69">
+          <stop stop-opacity="1" stop-color="#f9f3de" offset="0"/>
+          <stop stop-opacity="1" stop-color="#af995b" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path stroke="#8f5902" fill="url(#svg_69)" id="svg_34" d="m2.11676,16.32061l-0.13787,-5.05515l1.93015,-2.02206l10.11029,0l2.02206,2.29779l0,4.77941l-13.92463,0z"/>
+      <rect x="7.85379" y="6.30027" width="2.2932" height="4.3407" id="svg_38" fill="url(#svg_36)" stroke="#8f5902" rx="1" ry="1"/>
+      <circle stroke="#8f5902" fill="url(#svg_36)" id="svg_35" r="2.96392" cy="4.48149" cx="9.11757"/>
+      <line x1="2.44838" y1="12.03512" x2="15.5524" y2="12.03512" id="svg_39" stroke="#f9f3de" fill="none"/>
+      <path d="m6.72427,12.55859l4.74203,0l-2.30831,2.07258l-2.43372,-2.07258z" id="svg_43" fill="#000000" stroke="none"/>
+    </svg>
+  </g>-->
+
+  <g id="delete">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M3.77,0.941c0.898-0.233,1.763,1.124,2.211,1.572
+		C7.237,3.769,8.469,5,9.715,6.247c0.534,0.534,1.385,1.659,2.064,1.671c0.823,0.014,1.521-1.128,2.063-1.671
+		c1.299-1.299,2.363-2.363,3.685-3.685c0.622-0.623,1.447-1.655,2.014-1.671c0.715-0.019,1.397,1.004,1.818,1.425
+		c0.381,0.381,1.452,1.04,1.474,1.769c0.02,0.651-1.189,1.582-1.67,2.063c-1.352,1.352-2.406,2.357-3.734,3.685
+		c-0.54,0.54-1.65,1.395-1.671,2.015c-0.027,0.824,1.221,1.614,1.671,2.063c1.334,1.334,2.375,2.375,3.734,3.734
+		c0.488,0.488,1.67,1.385,1.67,2.014c0,0.701-1.091,1.386-1.474,1.769c-0.38,0.38-1.063,1.46-1.769,1.474
+		c-0.724,0.014-1.5-1.107-2.063-1.671c-1.691-1.691-2.93-2.98-4.619-4.668c-0.261-0.261-0.629-0.726-1.081-0.737
+		c-0.672-0.016-1.666,1.273-2.064,1.671c-1.317,1.317-2.406,2.455-3.685,3.734c-0.481,0.481-1.339,1.647-2.014,1.671
+		c-0.741,0.025-1.358-1.014-1.818-1.474C1.78,20.962,0.78,20.399,0.773,19.66c-0.006-0.735,1.24-1.633,1.671-2.063
+		c1.619-1.619,2.944-2.895,4.668-4.619c0.341-0.341,0.731-0.705,0.737-1.081c0.011-0.731-1.225-1.618-1.671-2.064
+		C4.823,8.479,3.773,7.478,2.444,6.148C1.872,5.577,0.786,4.712,0.773,4.134C0.759,3.47,1.627,2.936,2.1,2.464
+		C2.634,1.929,3.15,1.102,3.77,0.941z"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="delete">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <rect ry="3" rx="3" stroke="#800000" fill="#aa0000" id="svg_37" height="20.29514" width="21.17486" y="1.70304" x="1.42011"/>
+      <rect ry="3" rx="3" stroke="#ff5555" fill="#aa0000" id="svg_67" height="18.63022" width="19.61118" y="2.53597" x="2.20258"/>
+      <line stroke-width="2" fill="none" stroke="#ffffff" id="svg_68" y2="16.85127" x2="17.00646" y1="6.85127" x1="7.00646"/>
+      <line stroke-width="2" id="svg_70" fill="none" stroke="#ffffff" y2="16.85127" x2="7.00646" y1="6.85127" x1="17.00646"/>
+    </svg>
+  </g>-->
+
+  <g id="go_up">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="14px" height="14px" viewBox="0 0 14 14" enable-background="new 0 0 14 14" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M10.927,0.875c0.001,1.188,0.002,2.376,0.002,3.565
+	c0,0.024-0.005,0.049-0.008,0.079c-0.323,0-0.641,0-0.972,0c0-0.916,0-1.825,0-2.744c-1.541,0-3.068,0-4.61,0
+	c0,0.861,0,1.723,0,2.598c-0.962,0-1.91,0-2.867,0c0,2.697,0,5.382,0,8.078c1.886,0,3.766,0,5.655,0c0,0.296,0,0.579,0,0.879
+	c-0.05,0.003-0.102,0.009-0.155,0.009c-2.112,0.001-4.225,0-6.337,0.001c-0.055,0-0.11,0.006-0.165,0.009c0-3.314,0-6.628,0-9.942
+	c0.01-0.007,0.022-0.013,0.031-0.022c0.9-0.813,1.801-1.627,2.701-2.441c0.021-0.019,0.036-0.045,0.054-0.068
+	C6.479,0.875,8.703,0.875,10.927,0.875z"/>
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M9.782,7.781C9.161,8.442,8.54,9.102,7.904,9.777
+		C7.898,9.732,7.894,9.711,7.894,9.691c0-0.538-0.002-1.077,0.003-1.614c0-0.052,0.032-0.115,0.068-0.154
+		c0.426-0.47,0.854-0.937,1.284-1.402c0.374-0.403,0.752-0.802,1.129-1.203c0.019-0.02,0.04-0.038,0.065-0.063
+		c0.149,0.156,0.297,0.309,0.442,0.465c0.686,0.735,1.372,1.471,2.059,2.205C12.982,7.967,13,8.008,13,8.068
+		c-0.006,0.532-0.008,1.064-0.01,1.596c-0.001,0.028-0.001,0.056-0.017,0.098c-0.627-0.669-1.254-1.336-1.881-2.004
+		c-0.01,0.003-0.018,0.005-0.028,0.008c0,1.34,0,2.679,0,4.04c-0.123,0-0.225,0-0.328,0c-0.26,0-0.519,0.003-0.779,0.001
+		c-0.134-0.001-0.135-0.003-0.136-0.142c-0.006-1.232-0.01-2.466-0.015-3.699c0-0.06,0-0.119,0-0.178
+		C9.798,7.785,9.79,7.783,9.782,7.781z"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="go_up">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18">
+      <defs>
+        <linearGradient y2="0" x2="0.7" y1="0" x1="0" id="svg_74">
+          <stop stop-opacity="1" stop-color="#afe853" offset="0"/>
+          <stop stop-opacity="1" stop-color="#52a310" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path stroke="#008000" fill="url(#svg_74)" id="svg_33" d="m5.38492,16.77043l7.07692,0l0,-5.23077l4.15385,0l-7.69231,-10.15385l-7.69231,10.15385l4.15385,0l0,5.23077z"/>
+    </svg>
+  </g>-->
+
+
+  <g id="go_down">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="14px" height="14px" viewBox="0 0 14 14" enable-background="new 0 0 14 14" xml:space="preserve">
+<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M11.026,1c0.001,1.131,0.002,2.263,0.002,3.394
+	c0,0.023-0.005,0.047-0.008,0.075c-0.308,0-0.61,0-0.926,0c0-0.872,0-1.738,0-2.612c-1.467,0-2.921,0-4.389,0c0,0.82,0,1.64,0,2.473
+	c-0.916,0-1.818,0-2.729,0c0,2.568,0,5.124,0,7.691c1.795,0,3.586,0,5.384,0c0,0.281,0,0.552,0,0.837
+	c-0.047,0.003-0.097,0.009-0.148,0.009c-2.011,0.001-4.022,0-6.033,0.001c-0.052,0-0.105,0.005-0.157,0.009c0-3.155,0-6.311,0-9.466
+	c0.01-0.007,0.021-0.013,0.03-0.021c0.857-0.774,1.715-1.549,2.571-2.324C4.643,1.046,4.658,1.022,4.675,1C6.792,1,8.909,1,11.026,1
+	z"/>
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="#566072" d="M11.201,9.005c0.592-0.629,1.183-1.258,1.788-1.901
+		c0.005,0.043,0.01,0.064,0.01,0.083C13,7.699,13.001,8.212,12.997,8.723c0,0.05-0.031,0.109-0.064,0.146
+		c-0.405,0.447-0.813,0.892-1.223,1.335c-0.356,0.384-0.716,0.764-1.075,1.145c-0.018,0.019-0.038,0.037-0.062,0.06
+		c-0.142-0.149-0.283-0.294-0.421-0.443c-0.653-0.699-1.307-1.4-1.96-2.099C8.155,8.828,8.137,8.789,8.137,8.731
+		c0.005-0.506,0.007-1.013,0.01-1.519c0.001-0.027,0.001-0.054,0.016-0.093c0.597,0.637,1.194,1.272,1.791,1.908
+		c0.009-0.003,0.017-0.005,0.026-0.008c0-1.276,0-2.551,0-3.846c0.117,0,0.214,0,0.312,0c0.247,0,0.495-0.003,0.742-0.001
+		c0.127,0.001,0.129,0.003,0.129,0.135c0.005,1.173,0.01,2.348,0.014,3.522c0.001,0.057,0,0.113,0,0.17
+		C11.187,9.001,11.194,9.003,11.201,9.005z"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="go_down">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18">
+      <defs>
+        <linearGradient y2="0" x2="0.7" y1="0" x1="0" id="svg_75">
+          <stop stop-opacity="1" stop-color="#afe853" offset="0"/>
+          <stop stop-opacity="1" stop-color="#52a310" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path stroke="#008000" fill="url(#svg_75)" id="svg_33" d="m5.3015,1.69202l6.93483,0l0,5.07323l4.07045,0l-7.53786,9.84803l-7.53786,-9.84803l4.07045,0l0,-5.07323z"/>
+    </svg>
+  </g>-->
+
+  <g id="context_menu">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+       width="14px" height="14px" viewBox="0 0 14 14" enable-background="new 0 0 14 14" xml:space="preserve">
+<g>
+	<rect x="6.388" y="1.167" fill="#FFFFFF" width="7.612" height="2.328"/>
+	<rect x="6.388" y="5.614" fill="#FFFFFF" width="7.612" height="2.328"/>
+	<rect x="6.388" y="10.13" fill="#FFFFFF" width="7.612" height="2.328"/>
+</g>
+<polygon fill="#FFFFFF" points="2.329,8.391 0.192,5.234 4.467,5.234 "/>
+</svg>
+  </g>
+  
+  <!--<g id="context_menu">
+    <svg width="120" height="120" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-width="0" id="svg_11" d="m4.5,46.5l52,0l-26,38l-26,-38z" stroke="#000" fill="#000"/>
+      <g id="svg_16">
+        <line stroke-width="10" id="svg_12" y2="27.5" x2="117.5" y1="27.5" x1="59.5" stroke="#000" fill="#000"/>
+        <line id="svg_13" stroke-width="10" y2="51.5" x2="117.5" y1="51.5" x1="59.5" stroke="#000" fill="#000"/>
+        <line id="svg_14" stroke-width="10" y2="73.5" x2="117.5" y1="73.5" x1="59.5" stroke="#000" fill="#000"/>
+        <line id="svg_15" stroke-width="10" y2="97.5" x2="117.5" y1="97.5" x1="59.5" stroke="#000" fill="#000"/>
+      </g>
+    </svg>
+  </g>-->
+
+  
+  <g id="move_bottom">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" points="
+	9.141,6.694 18.66,6.694 18.66,14.166 15.484,14.166 15.484,19.288 5.562,19.288 5.562,10.557 9.141,10.557 "/>
+<rect x="1.281" y="3" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="7.86" height="7.557"/>
+<rect x="15.484" y="14.166" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="7.859" height="7.559"/>
+</svg>
+  </g>
+  
+  <!--<g id="move_bottom">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 23">
+      <defs>
+        <linearGradient y2="0" x2="1" y1="0" x1="0" id="svg_80">
+          <stop stop-opacity="1" stop-color="#bc7f05" offset="0"/>
+          <stop stop-opacity="1" stop-color="#fcfc9f" offset="1"/>
+        </linearGradient>
+      </defs>
+      <line stroke-width="2" fill="none" stroke="#000000" id="svg_72" y2="2.5" x2="22" y1="2.5" x1="10.5"/>
+      <line id="svg_73" stroke-width="2" fill="none" stroke="#000000" y2="6.5" x2="21.99844" y1="6.5" x1="10.49844"/>
+      <line id="svg_74" stroke-width="2" fill="none" stroke="#000000" y2="10.5" x2="21.99922" y1="10.5" x1="10.49922"/>
+      <line id="svg_75" stroke-width="2" fill="none" stroke="#000000" y2="14.5" x2="21.99922" y1="14.5" x1="10.49922"/>
+      <rect stroke="#000000" fill="url(#svg_80)" id="svg_77" height="2.2" width="20" y="17.65" x="1.65"/>
+      <path stroke="none" fill="#000000" id="svg_81" d="m4.25,1.55l2.35,0l0,11.05l2,0l-3.175,3.45l-3.175,-3.45l2,0l0,-11.05z"/>
+    </svg>
+  </g>-->
+
+  <g id="move_top">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="5.381" y="5.328" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="13.808" height="13.278"/>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" points="
+	1,2 9.763,2 9.763,5.328 5.381,5.328 5.381,10.426 1,10.426 "/>
+<polygon fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" points="
+	19.188,13.242 23.571,13.242 23.571,21.667 14.808,21.667 14.808,18.605 19.188,18.605 "/>
+</svg>
+  </g>
+  
+  <!--<g id="move_top">
+    <svg viewBox="0 0 23 23" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_86" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#9fdcf4" stop-opacity="1"/>
+          <stop offset="1" stop-color="#617e96" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <line x1="1.3" y1="8.19922" x2="12.8" y2="8.19922" id="svg_72" stroke="#000000" fill="none" stroke-width="2"/>
+      <line x1="1.29844" y1="12.19922" x2="12.79844" y2="12.19922" stroke="#000000" fill="none" stroke-width="2" id="svg_73"/>
+      <line x1="1.29922" y1="16.19922" x2="12.79922" y2="16.19922" stroke="#000000" fill="none" stroke-width="2" id="svg_74"/>
+      <line x1="1.29922" y1="20.19922" x2="12.79922" y2="20.19922" stroke="#000000" fill="none" stroke-width="2" id="svg_75"/>
+      <rect x="1.55" y="1.85" width="20" height="3.2" id="svg_77" fill="url(#svg_86)" stroke="#000000"/>
+      <path d="m16.83475,21.14603l2.33207,0l0,-11.04578l1.98474,0l-3.15077,-3.44869l-3.15077,3.44869l1.98474,0l0,11.04578z" id="svg_81" fill="#000000" stroke="none"/>
+    </svg>
+  </g>-->
+
+  <g id="to_path">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient y2="0.46875" x2="0.42969" y1="0.10156" x1="0.10547" id="svg_105">
+          <stop stop-color="#ff0000" offset="0"/>
+          <stop stop-opacity="0" stop-color="#ff0000" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <circle cx="21" cy="21.3125" r="18.44531" id="svg_120" fill="url(#svg_105)" stroke="#000000"/>
+        <path fill="none" stroke="#000000" d="m2.875,21.3125c-0.375,-9.25 7.75,-18.875 17.75,-18" id="svg_115"/>
+        <line x1="25.375" y1="3.0625" x2="8.5" y2="3.0625" id="svg_116" stroke="#808080" fill="none"/>
+        <line x1="2.625" y1="24.75" x2="2.625" y2="9.8125" id="svg_117" stroke="#808080" fill="none"/>
+        <circle cx="8.5" cy="2.9375" r="1.95313" fill="#00ffff" stroke="#0000ff" stroke-width="0.5" id="svg_118"/>
+        <circle cx="2.625" cy="9.8125" r="1.95313" fill="#00ffff" stroke="#0000ff" stroke-width="0.5" id="svg_119"/>
+        <circle cx="20.875" cy="3.1875" r="2.5" id="svg_112" fill="#00ffff" stroke="#0000ff"/>
+        <circle cx="2.875" cy="21.0625" r="2.5" fill="#00ffff" stroke="#0000ff" id="svg_114"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="link_controls">
+    <svg viewBox="0 0 24 24" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-width="2" id="svg_102" d="m9.875,23c-2,-4.25 -1.6875,-7.375 1.6875,-10.5c3.375,-3.125 7.5625,-2.75 11.0625,2" stroke="#8dd35f" fill="none"/>
+      <line fill="none" stroke="#606060" id="svg_109" y2="4" x2="19" y1="19" x1="4"/>
+      <circle stroke="#0000ff" fill="#00ffff" id="svg_111" r="2.17578" cy="11.5" cx="11.5"/>
+      <circle stroke-width="0.5" id="svg_121" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="4" cx="19"/>
+      <circle id="svg_123" stroke-width="0.5" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="19" cx="4"/>
+    </svg>
+  </g>
+
+  <g id="reorient">
+    <svg viewBox="0 0 24 24" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient y2="1" x2="1" y1="1" x1="0" id="svg_113">
+          <stop stop-opacity="0" stop-color="#0000ff" offset="0"/>
+          <stop stop-opacity="1" stop-color="#507ece" offset="1"/>
+        </linearGradient>
+      </defs>
+      <rect stroke-dasharray="2,2" stroke="#0000ff" fill="none" id="svg_108" height="19.125" width="18.625" y="2.625" x="2.875"/>
+      <rect transform="rotate(45, 12.2344, 12.1719)" stroke="#000000" fill="url(#svg_113)" id="svg_107" height="6.125" width="16" y="9.10848" x="4.23267"/>
+    </svg>
+  </g>
+
+  <g id="group">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	
+		<rect x="2.833" y="2.946" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="13.247" height="12.629"/>
+	
+		<rect x="1.538" y="1.712" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.59" height="2.469"/>
+</g>
+<g>
+	
+		<rect x="6.594" y="8.739" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="13.247" height="12.629"/>
+	
+		<rect x="18.546" y="20.133" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.59" height="2.469"/>
+</g>
+<rect x="19.791" y="1.712" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.589" height="2.469"/>
+<rect x="1.538" y="20.656" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.59" height="2.469"/>
+</svg>
+  </g>
+  
+  <!--<g id="group">
+    <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <defs>
+        <linearGradient id="svg_90" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ccddff" stop-opacity="1"/>
+          <stop offset="1" stop-color="#789fed" stop-opacity="1"/>
+        </linearGradient>
+        <linearGradient id="svg_92" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#70a1e5" stop-opacity="1"/>
+          <stop offset="1" stop-color="#4b6baf" stop-opacity="1"/>
+        </linearGradient>
+      </defs>
+      <rect x="13.5" y="0.5" width="2" height="2" fill="#a0a0a0" stroke="#555555" id="svg_79"/>
+      <rect x="13.5" y="13.5" width="2" height="2" fill="#a0a0a0" stroke="#555555" id="svg_82"/>
+      <rect x="0.5" y="13.5" width="2" height="2" fill="#a0a0a0" stroke="#555555" id="svg_83"/>
+      <rect x="2.5" y="2.5" width="8" height="7" fill="#a0a0a0" stroke="#555555" id="svg_85"/>
+      <rect x="2.5" y="2.5" width="8" height="7" fill="url(#svg_90)" stroke="url(#svg_92)" id="svg_87"/>
+      <rect x="5.5" y="6.5" width="8" height="7" id="svg_84" fill="#7399d6" stroke="url(#svg_92)"/>
+      <rect x="0.5" y="0.5" width="2" height="2" id="svg_78" fill="#a0a0a0" stroke="#555555"/>
+    </svg>
+  </g>-->
+
+  <g id="ungroup">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	
+		<rect x="7.64" y="8.724" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="13.4" height="12.776"/>
+	
+		<rect x="6.329" y="7.475" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.621" height="2.498"/>
+	
+		<rect x="19.73" y="7.475" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.62" height="2.498"/>
+	
+		<rect x="6.329" y="20.252" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.621" height="2.498"/>
+	
+		<rect x="19.73" y="20.252" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.62" height="2.498"/>
+</g>
+<g>
+	
+		<rect x="3.821" y="2.96" fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="13.4" height="12.777"/>
+	
+		<rect x="2.51" y="1.712" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.621" height="2.498"/>
+	
+		<rect x="15.911" y="1.712" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.621" height="2.498"/>
+	
+		<rect x="2.51" y="14.488" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.621" height="2.498"/>
+	
+		<rect x="15.911" y="14.488" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.0001" stroke-miterlimit="2.6131" width="2.621" height="2.498"/>
+</g>
+</svg>
+  </g>
+
+  <g id="unlink_use">
+    <svg width="222" height="222" xmlns="http://www.w3.org/2000/svg">
+      <path id="svg_1" d="m93.75,118.44922c-4.5,13.58447 -14.66553,11.5 -28.25,11.5l-34,0c-13.58447,0 -24.5,-7.16553 -24.5,-21.5c0,-14.33447 10.91553,-20.5 24.5,-20.5l34,0c13.58447,0 19.75,-2.33447 26.5,10.75" stroke-width="13" stroke="#3f3f3f" fill="none"/>
+      <g id="svg_11">
+        <line id="svg_4" y2="65.94563" x2="83.07683" y1="28.27895" x1="45.41017" stroke-linecap="round" stroke-width="8" stroke="#007fff" fill="none"/>
+        <line id="svg_5" y2="15.01293" x2="109.41467" y1="65.94638" x1="109.41467" stroke-linecap="round" stroke-width="8" stroke="#007fff" fill="none"/>
+        <line id="svg_6" y2="29.31928" x2="177.58937" y1="65.94638" x1="140.96227" stroke-linecap="round" stroke-width="8" stroke="#007fff" fill="none"/>
+      </g>
+      <g id="svg_12" transform="rotate(-180, 108, 172.111)">
+        <line y2="190.94563" x2="79.57683" y1="153.27895" x1="41.91017" stroke-linecap="round" stroke-width="8" stroke="#007fff" fill="none" id="svg_13"/>
+        <line y2="140.01293" x2="105.91467" y1="190.94638" x1="105.91467" stroke-linecap="round" stroke-width="8" stroke="#007fff" fill="none" id="svg_14"/>
+        <line y2="154.31928" x2="174.08937" y1="190.94638" x1="137.46227" stroke-linecap="round" stroke-width="8" stroke="#007fff" fill="none" id="svg_15"/>
+      </g>
+      <path transform="rotate(-180, 172.125, 108.926)" id="svg_2" d="m215.5,118.44901c-4.5,13.58499 -14.6655,11.5 -28.25,11.5l-34,0c-13.5845,0 -24.5,-7.16501 -24.5,-21.5c0,-14.3343 10.9155,-20.4998 24.5,-20.4998l34,0c13.5845,0 19.75,-2.3345 26.5,10.75" stroke-width="13" stroke="#3f3f3f" fill="none"/>
+    </svg>
+  </g>
+
+  <g id="width">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+      <path id="svg_6" d="m19,42.5l-7.5,7.5l7.5,7.5l0,-15zm0,7.5l62,0l0,-7.5l7.5,7.5l-7.5,7.5l0,-7.5" stroke-width="8" stroke="#000000" fill="#000000"/>
+    </svg>
+  </g>
+
+  <g id="height">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+      <path transform="rotate(90, 50, 50)" fill="#000000" stroke="#000000" stroke-width="8" d="m19,42.5l-7.5,7.5l7.5,7.5l0,-15zm0,7.5l62,0l0,-7.5l7.5,7.5l-7.5,7.5l0,-7.5" id="svg_6"/>
+    </svg>
+  </g>
+
+  <g id="c_radius">
+    <svg width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+      <rect stroke="#404040" fill="none" stroke-width="0.5" x="2.37501" y="2.4375" width="43.9375" height="43.9375" id="svg_1" rx="13" ry="13"/>
+      <path fill="none" stroke="#000000" d="m2.43674,15.88952l13.73722,0l0.08978,-13.46483m0.08978,14.08493" id="svg_3"/>
+      <line fill="none" stroke="#000000" x1="16.35107" y1="15.88934" x2="5.20504" y2="5.20504" id="svg_4" stroke-dasharray="2,2"/>
+    </svg>
+  </g>
+
+  <g id="angle">
+    <svg width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-width="2" stroke-dasharray="1,3" id="svg_6" d="m32.78778,41.03469c-0.40379,-8.68145 -4.50873,-16.79003 -12.11365,-20.5932" stroke="#000000" fill="none"/>
+      <path id="svg_7" d="m29.20348,7.67055l-24.20348,34.47921l41.16472,0" stroke-width="3" stroke="#404040" fill="none"/>
+    </svg>
+  </g>
+
+  <g id="blur">
+    <svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <filter id="svg_4_blur" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="25"/>
+        </filter>
+      </defs>
+      <circle fill="#000000" stroke="#000000" stroke-width="5" stroke-dasharray="null" cx="150" cy="150" r="91.80151" id="svg_4" filter="url(#svg_4_blur)"/>
+    </svg>
+  </g>
+
+  <g id="fontsize">
+    <svg width="50" height="50" xmlns="http://www.w3.org/2000/svg">
+      <text fill="#606060" stroke="none" x="14.451" y="41.4587" id="svg_2" font-size="26" font-family="serif" text-anchor="middle">T</text>
+      <text fill="#000000" stroke="none" x="28.853" y="41.8685" font-size="52" font-family="serif" text-anchor="middle" xml:space="preserve" id="svg_3">T</text>
+    </svg>
+  </g>
+
+  <g id="align">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+       width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="11.795" y="3.24" fill="#FFFFFF" width="1.405" height="18.344"/>
+<rect x="11.008" y="7.974" fill="#D6D6D6" width="2.979" height="1.919"/>
+<rect x="6.602" y="3.24" fill="#FFFFFF" width="1.405" height="18.344"/>
+<rect x="5.815" y="15.406" fill="#D6D6D6" width="2.978" height="1.919"/>
+<rect x="1.409" y="3.24" fill="#FFFFFF" width="1.405" height="18.344"/>
+<rect x="0.622" y="11.297" fill="#D6D6D6" width="2.978" height="1.919"/>
+<polygon fill="#FFFFFF" points="24.118,10.701 21.337,14.007 18.557,10.701 "/>
+</svg>
+
+  </g>
+  
+  <!--<g id="align">
+    <svg width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+      <rect stroke="#606060" fill="#c0c0c0" id="svg_4" height="7" width="12" y="7.5" x="4.5"/>
+      <rect stroke="#c15909" fill="#ef9a23" id="svg_2" height="40" width="2" y="-10" x="9.5"/>
+      <rect stroke="#ffffff" fill="none" id="svg_5" height="5" width="10" y="8.5" x="5.5"/>
+    </svg>
+  </g>-->
+
+
+  <g id="align_left">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.271" y="0.416" width="23.313" height="23.268"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M23.583,21.14
+		c-0.026,0.06-0.059,0.116-0.082,0.178c-0.211,0.565-0.697,0.906-1.312,0.906c-3.515,0.002-7.028,0.002-10.542,0.002
+		c-2.337,0-4.674-0.001-7.012,0c-0.869,0-1.45-0.583-1.447-1.455c0.001-1.931,0-3.862,0-5.794c0-0.903,0.554-1.469,1.452-1.469
+		c5.252-0.002,10.502-0.002,15.753-0.002c0.57,0,1.138-0.002,1.708,0c0.755,0,1.194,0.318,1.439,1.038
+		c0.007,0.021,0.027,0.034,0.042,0.05V21.14z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M1.181,0.416
+		c0.414,0.179,0.55,0.492,0.55,0.938c-0.01,7.124-0.01,14.247,0,21.369c0,0.456-0.127,0.776-0.55,0.961H0.817
+		c-0.254-0.11-0.436-0.293-0.546-0.545V0.961c0.109-0.254,0.29-0.438,0.546-0.545H1.181z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.817,0.416
+		C0.561,0.524,0.38,0.708,0.271,0.961V0.416H0.817z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.271,23.139
+		c0.11,0.252,0.292,0.435,0.546,0.545H0.271V23.139z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M11.221,1.873
+		c2.186,0,4.371-0.001,6.557,0c0.856,0,1.432,0.568,1.433,1.421c0.004,1.976,0.003,3.953-0.001,5.93
+		c-0.003,0.777-0.594,1.365-1.372,1.366c-4.416,0.002-8.833,0.003-13.249,0.001c-0.808,0-1.397-0.585-1.399-1.388
+		C3.185,7.212,3.186,5.22,3.191,3.229c0.001-0.759,0.6-1.353,1.359-1.353C6.775,1.873,8.998,1.874,11.221,1.873L11.221,1.873z
+		 M11.201,3.32v0.001c-1.896,0-3.792,0-5.69,0c-0.524,0-0.87,0.341-0.871,0.865C4.637,5.542,4.636,6.898,4.638,8.253
+		c0.001,0.554,0.34,0.892,0.895,0.892c3.786,0,7.571,0,11.356-0.001c0.526,0,0.87-0.343,0.87-0.866
+		c0.002-1.355,0.002-2.71,0.002-4.066c-0.001-0.556-0.336-0.889-0.895-0.89C14.979,3.319,13.089,3.32,11.201,3.32"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="align_left">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+      <rect stroke="#606060" fill="#ffffff" id="svg_4" height="7" width="12" y="2.5" x="2.5"/>
+      <rect stroke="none" fill="#c0c0c0" id="svg_5" height="4" width="11" y="4" x="2"/>
+      <rect id="svg_6" stroke="#606060" fill="#ffffff" height="7" width="18" y="12.5" x="2.5"/>
+      <rect id="svg_7" stroke="none" fill="#c0c0c0" height="4" width="17" y="14" x="2"/>
+      <rect stroke="#c15909" fill="#ef9a23" id="svg_2" height="40" width="2" y="-10" x="1.5"/>
+    </svg>
+  </g>-->
+
+
+  <g id="align_center">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="1.001" y="0" width="20.994" height="24"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M21.996,21.375
+		c-0.029,0.061-0.061,0.121-0.086,0.184c-0.217,0.582-0.717,0.936-1.352,0.936c-3.615,0.002-7.232,0.002-10.85,0.002
+		c-2.408,0-4.813-0.002-7.218,0c-0.895,0-1.493-0.602-1.49-1.502c0.002-1.992,0-3.984,0-5.978c0-0.929,0.569-1.515,1.494-1.515
+		C7.899,13.5,13.307,13.5,18.713,13.5c0.586,0,1.17,0,1.758,0c0.777,0,1.229,0.328,1.482,1.072c0.008,0.02,0.027,0.035,0.043,0.053
+		V21.375z"/>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M12.249,23.01c-0.006-4.172-0.008-8.344-0.007-12.516c-0.499,0-0.999,0-1.497,0
+		v12.943c0.113,0.262,0.301,0.447,0.563,0.563h0.375C12.118,23.811,12.249,23.479,12.249,23.01"/>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M11.52,1.502c0.242,0,0.486,0,0.729,0c0-0.178,0-0.357,0-0.536
+		c0-0.46-0.14-0.784-0.566-0.967h-0.375c-0.264,0.112-0.451,0.3-0.563,0.563v0.942c0.257,0,0.516,0,0.774,0V1.502z"/>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M18.33,10.494c0.801,0,1.41-0.607,1.412-1.409
+		c0.004-2.04,0.006-4.078,0.002-6.117c-0.002-0.88-0.594-1.465-1.475-1.466c-2.008-0.002-4.014,0-6.021,0c-0.243,0-0.487,0-0.729,0
+		v0.001c-0.258,0-0.517,0-0.774,0c-2.03,0-4.062-0.001-6.092,0.001c-0.783,0-1.399,0.612-1.401,1.396
+		C3.247,4.956,3.245,7.01,3.25,9.064c0.002,0.828,0.609,1.43,1.441,1.431c2.018,0.001,4.035-0.001,6.054-0.001
+		c0.498,0,0.998,0,1.497,0C14.271,10.494,16.301,10.495,18.33,10.494 M5.663,9.003c-0.571,0-0.921-0.348-0.921-0.92
+		c-0.002-1.397,0-2.795,0.002-4.193c0-0.541,0.355-0.893,0.896-0.893c1.701,0,3.403,0,5.105,0c0.25,0,0.502,0,0.752,0V2.995
+		c0.25,0,0.5,0,0.749,0c1.696,0,3.39-0.001,5.085,0.001c0.574,0,0.918,0.345,0.918,0.918c0.002,1.398,0,2.796,0,4.193
+		c0,0.541-0.354,0.894-0.896,0.894c-1.703,0.001-3.406,0-5.11,0.001c-0.499,0-0.999,0-1.498,0C9.051,9.002,7.357,9.003,5.663,9.003"
+		/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="align_center">
+    <svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <rect x="1.5" y="12.5" width="18" height="7" fill="#c0c0c0" stroke="#606060" id="svg_6"/>
+      <rect x="4.5" y="2.5" width="12" height="7" id="svg_4" fill="#c0c0c0" stroke="#606060"/>
+      <rect x="9.5" y="-10" width="2" height="40" id="svg_2" fill="#ef9a23" stroke="#c15909"/>
+      <rect x="2.5" y="13.5" width="16" height="5" fill="none" stroke="#ffffff" id="svg_7"/>
+      <rect x="5.5" y="3.5" width="10" height="5" id="svg_5" fill="none" stroke="#ffffff"/>
+    </svg>
+  </g>-->
+
+  <g id="align_right">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.271" y="0.417" width="23.313" height="23.268"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.271,2.96
+		c0.026-0.06,0.059-0.116,0.082-0.178C0.564,2.217,1.05,1.876,1.665,1.876c3.515-0.002,7.028-0.002,10.542-0.002
+		c2.337,0,4.675,0.001,7.012,0c0.868,0,1.45,0.583,1.447,1.455c-0.001,1.931,0,3.862,0,5.794c0,0.903-0.554,1.469-1.452,1.469
+		c-5.252,0.002-10.501,0.002-15.752,0.002c-0.57,0-1.138,0.002-1.708,0c-0.755,0-1.194-0.318-1.439-1.038
+		c-0.007-0.021-0.027-0.034-0.042-0.05V2.96z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M22.673,23.685
+		c-0.413-0.179-0.55-0.492-0.55-0.938c0.01-7.123,0.01-14.247,0-21.369c0-0.456,0.127-0.776,0.55-0.961h0.364
+		c0.254,0.11,0.436,0.293,0.547,0.545v22.177c-0.109,0.254-0.291,0.438-0.547,0.546H22.673z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M23.037,23.685
+		c0.256-0.108,0.438-0.292,0.547-0.546v0.546H23.037z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M23.584,0.961
+		c-0.111-0.252-0.293-0.435-0.547-0.545h0.547V0.961z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M12.633,22.228
+		c-2.186,0-4.371,0.001-6.557-0.001c-0.856,0-1.432-0.567-1.433-1.421c-0.004-1.976-0.003-3.952,0.001-5.931
+		c0.003-0.776,0.594-1.365,1.372-1.365c4.416-0.002,8.833-0.003,13.249-0.001c0.809,0.001,1.397,0.585,1.399,1.388
+		c0.005,1.992,0.003,3.984-0.002,5.976c-0.001,0.759-0.601,1.353-1.359,1.353C17.079,22.228,14.856,22.227,12.633,22.228
+		L12.633,22.228z M12.653,20.78L12.653,20.78c1.896-0.001,3.792-0.001,5.69-0.002c0.523-0.001,0.869-0.341,0.871-0.864
+		c0.002-1.355,0.003-2.712,0.001-4.066c-0.001-0.555-0.34-0.893-0.895-0.893c-3.786,0-7.571,0-11.356,0.002
+		c-0.526,0-0.87,0.344-0.87,0.866c-0.002,1.355-0.002,2.71-0.002,4.066c0.001,0.556,0.336,0.89,0.895,0.89
+		C8.875,20.781,10.765,20.78,12.653,20.78"/>
+</g>
+</svg>
+    
+  </g>
+
+  
+  <!--<g id="align_right">
+    <svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <rect x="7.5" y="2.5" width="12" height="7" id="svg_4" fill="#ffffff" stroke="#606060"/>
+      <rect x="9" y="4" width="11" height="4" id="svg_5" fill="#c0c0c0" stroke="none"/>
+      <rect x="1.5" y="12.5" width="18" height="7" fill="#ffffff" stroke="#606060" id="svg_6"/>
+      <rect x="3" y="14" width="17" height="4" fill="#c0c0c0" stroke="none" id="svg_7"/>
+      <rect x="18.5" y="-10" width="2" height="40" id="svg_2" fill="#ef9a23" stroke="#c15909"/>
+    </svg>
+  </g>-->
+
+
+  <g id="align_top">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.293" y="0.395" width="23.269" height="23.313"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M21.018,23.707
+		c0.06-0.025,0.116-0.059,0.178-0.082c0.565-0.211,0.906-0.697,0.906-1.311c0.002-3.516,0.002-7.029,0.002-10.542
+		c0-2.337-0.001-4.675,0-7.012c0-0.868-0.583-1.45-1.455-1.447c-1.931,0.001-3.862,0-5.794,0c-0.903,0-1.469,0.554-1.469,1.452
+		c-0.002,5.252-0.002,10.502-0.002,15.752c0,0.57-0.002,1.139,0,1.709c0,0.754,0.318,1.193,1.038,1.439
+		c0.021,0.006,0.034,0.027,0.05,0.041H21.018z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.293,1.306
+		c0.179,0.413,0.492,0.55,0.938,0.55c7.123-0.01,14.247-0.01,21.369,0c0.456,0,0.776-0.127,0.961-0.55V0.941
+		c-0.11-0.254-0.293-0.436-0.545-0.547H0.839C0.585,0.504,0.401,0.686,0.293,0.941V1.306z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.293,0.941
+		c0.108-0.256,0.292-0.438,0.546-0.547H0.293V0.941z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M23.017,0.395
+		c0.252,0.111,0.435,0.293,0.545,0.547V0.395H23.017z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M1.751,11.345
+		c0-2.223-0.001-4.446,0.002-6.67c0-0.759,0.594-1.358,1.353-1.359c1.991-0.005,3.983-0.007,5.976-0.002
+		c0.803,0.002,1.387,0.591,1.388,1.399c0.002,4.416,0.001,8.832-0.001,13.248c0,0.779-0.589,1.369-1.365,1.373
+		c-1.979,0.004-3.955,0.004-5.931,0c-0.854,0-1.421-0.576-1.421-1.432C1.749,15.717,1.75,13.531,1.751,11.345L1.751,11.345z
+		 M3.197,11.325c0,1.888-0.001,3.778,0.001,5.665c0,0.559,0.334,0.895,0.89,0.895c1.356,0,2.711,0,4.066-0.002
+		c0.522,0,0.866-0.344,0.866-0.869c0.002-3.785,0.002-7.57,0.002-11.356c0-0.555-0.338-0.894-0.893-0.895
+		C6.775,4.761,5.419,4.762,4.063,4.764C3.54,4.766,3.2,5.111,3.199,5.635C3.198,7.533,3.198,9.429,3.197,11.325L3.197,11.325"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="align_top">
+    <svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <g transform="rotate(90, 11, 11)" id="svg_1">
+        <rect x="2.5" y="3.5" width="12" height="7" id="svg_4" fill="#ffffff" stroke="#606060"/>
+        <rect x="2" y="5" width="11" height="4" id="svg_5" fill="#c0c0c0" stroke="none"/>
+        <rect x="2.5" y="13.5" width="18" height="7" fill="#ffffff" stroke="#606060" id="svg_6"/>
+        <rect x="2" y="15" width="17" height="4" fill="#c0c0c0" stroke="none" id="svg_7"/>
+        <rect x="1.5" y="-9" width="2" height="40" id="svg_2" fill="#ef9a23" stroke="#c15909"/>
+      </g>
+    </svg>
+  </g>-->
+
+
+  <g id="align_middle">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" width="24" height="20.995"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M21.375,0
+		c0.062,0.028,0.121,0.061,0.185,0.084c0.582,0.216,0.935,0.717,0.935,1.351c0.002,3.617,0.002,7.234,0.002,10.851
+		c0,2.408-0.001,4.813,0,7.218c0,0.895-0.601,1.493-1.502,1.49c-1.991-0.002-3.983,0-5.977,0c-0.93,0-1.515-0.569-1.515-1.494
+		c-0.002-5.405-0.002-10.812-0.002-16.218c0-0.586-0.001-1.171,0-1.758c0-0.777,0.328-1.229,1.071-1.482
+		C14.593,0.035,14.608,0.015,14.625,0H21.375z"/>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M23.01,9.746c-4.172,0.006-8.343,0.008-12.515,0.007c0,0.499,0,0.999,0,1.497
+		h12.943c0.262-0.113,0.448-0.301,0.563-0.563v-0.375C23.812,9.877,23.479,9.746,23.01,9.746"/>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M1.503,10.475c0-0.242,0-0.486,0-0.729c-0.178,0-0.357,0-0.536,0
+		c-0.46,0-0.784,0.14-0.967,0.566v0.375c0.112,0.264,0.3,0.451,0.563,0.563h0.942c0-0.257,0-0.516,0-0.774H1.503z"/>
+	<path clip-path="url(#SVGID_1_)" fill="#FFFFFF" d="M10.495,3.665c0-0.8-0.607-1.409-1.409-1.411
+		c-2.04-0.005-4.078-0.006-6.117-0.002c-0.88,0.002-1.465,0.594-1.466,1.475c-0.002,2.007,0,4.014,0,6.02c0,0.243,0,0.487,0,0.729
+		h0.001c0,0.258,0,0.517,0,0.774c0,2.03-0.001,4.062,0.001,6.092c0,0.783,0.612,1.399,1.396,1.401
+		c2.055,0.005,4.109,0.007,6.164,0.002c0.828-0.002,1.43-0.609,1.431-1.441c0.001-2.018-0.001-4.035-0.001-6.054
+		c0-0.498,0-0.998,0-1.497C10.495,7.724,10.496,5.694,10.495,3.665 M9.003,16.332c0,0.571-0.348,0.921-0.92,0.921
+		c-1.397,0.002-2.795,0-4.193-0.002c-0.541,0-0.893-0.355-0.893-0.896c0-1.701,0-3.403,0-5.105c0-0.25,0-0.502,0-0.752H2.996
+		c0-0.25,0-0.5,0-0.749c0-1.696-0.001-3.39,0.001-5.085c0-0.573,0.345-0.917,0.918-0.918c1.398-0.001,2.796,0,4.193,0.001
+		c0.541,0,0.894,0.353,0.894,0.896c0.001,1.704,0,3.407,0.001,5.111c0,0.499,0,0.999,0,1.498
+		C9.003,12.944,9.003,14.638,9.003,16.332"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="align_middle">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+      <g transform="rotate(90, 12, 11.5)" id="svg_1">
+        <rect id="svg_6" stroke="#606060" fill="#c0c0c0" height="7" width="18" y="14" x="3"/>
+        <rect stroke="#606060" fill="#c0c0c0" id="svg_4" height="7" width="12" y="4" x="6"/>
+        <rect stroke="#c15909" fill="#ef9a23" id="svg_2" height="40" width="2" y="-8.5" x="11"/>
+        <rect id="svg_7" stroke="#ffffff" fill="none" height="5" width="16" y="15" x="4"/>
+        <rect stroke="#ffffff" fill="none" id="svg_5" height="5" width="10" y="5" x="7"/>
+      </g>
+    </svg>
+  </g>-->
+
+
+  <g id="align_bottom">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.293" y="0.394" width="23.268" height="23.313"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M21.018,0.394
+		c0.06,0.026,0.116,0.059,0.178,0.082c0.565,0.211,0.906,0.697,0.906,1.312c0.002,3.515,0.002,7.028,0.002,10.542
+		c0,2.337-0.001,4.675,0,7.012c0,0.868-0.583,1.45-1.455,1.447c-1.931-0.001-3.862,0-5.794,0c-0.903,0-1.469-0.554-1.469-1.452
+		c-0.002-5.252-0.002-10.501-0.002-15.752c0-0.57-0.002-1.138,0-1.708c0-0.755,0.318-1.194,1.038-1.439
+		c0.021-0.007,0.034-0.027,0.05-0.042H21.018z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.293,22.796
+		c0.179-0.413,0.492-0.55,0.938-0.55c7.124,0.01,14.247,0.01,21.369,0c0.456,0,0.776,0.127,0.961,0.55v0.364
+		c-0.11,0.254-0.293,0.436-0.545,0.547H0.839c-0.254-0.109-0.438-0.291-0.545-0.547V22.796z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M0.293,23.16
+		c0.108,0.256,0.292,0.438,0.545,0.547H0.293V23.16z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M23.017,23.707
+		c0.252-0.111,0.435-0.293,0.545-0.547v0.547H23.017z"/>
+	<path clip-path="url(#SVGID_1_)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFFFF" d="M1.75,12.756
+		c0-2.186-0.001-4.371,0-6.557c0-0.856,0.568-1.432,1.421-1.433c1.976-0.004,3.953-0.003,5.93,0.001
+		c0.777,0.003,1.365,0.594,1.366,1.372c0.002,4.416,0.003,8.833,0.001,13.249c0,0.809-0.585,1.397-1.388,1.399
+		c-1.992,0.005-3.984,0.003-5.976-0.002c-0.759-0.001-1.353-0.601-1.353-1.359C1.75,17.202,1.751,14.979,1.75,12.756L1.75,12.756z
+		 M3.198,12.776h0.001c0,1.896,0,3.792,0,5.69c0,0.523,0.341,0.869,0.865,0.871c1.355,0.002,2.711,0.003,4.066,0.001
+		c0.554-0.001,0.892-0.34,0.892-0.895c0-3.786,0-7.571-0.001-11.356c0-0.526-0.343-0.87-0.866-0.87
+		c-1.355-0.002-2.71-0.002-4.066-0.002c-0.556,0.001-0.889,0.336-0.89,0.895C3.197,8.998,3.198,10.888,3.198,12.776"/>
+</g>
+</svg>
+  </g>
+  
+  <!--<g id="align_bottom">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+      <g transform="rotate(90, 11, 11)" id="svg_1">
+        <rect stroke="#606060" fill="#ffffff" id="svg_4" height="7" width="12" y="2.5" x="7.5"/>
+        <rect stroke="none" fill="#c0c0c0" id="svg_5" height="4" width="11" y="4" x="9"/>
+        <rect id="svg_6" stroke="#606060" fill="#ffffff" height="7" width="18" y="12.5" x="1.5"/>
+        <rect id="svg_7" stroke="none" fill="#c0c0c0" height="4" width="17" y="14" x="3"/>
+        <rect stroke="#c15909" fill="#ef9a23" id="svg_2" height="40" width="2" y="-10" x="18.5"/>
+      </g>
+    </svg>
+  </g>-->
+
+  <g id="linecap_butt">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:se="http://svg-edit.googlecode.com" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <linearGradient id="svg_8" x1="0.8" y1="1" x2="0.2" y2="1">
+          <stop offset="0" stop-color="#000000" stop-opacity="1"/>
+          <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <rect fill="url(#svg_8)" stroke="#a0a0a0" stroke-width="2" x="-15.20196" y="43.5974" width="94.8373" height="50.3728" id="svg_3" transform="rotate(-45, 32.2148, 68.7832)"/>
+        <path id="svg_1" d="m6.63133,95.07755l59.17514,-59.17514" stroke-width="3" stroke="#00ffff" fill="none"/>
+        <path id="svg_2" d="m51.62893,36.10742l13.05662,-13.05662l13.05661,13.05662l-13.05661,13.05662l-13.05662,-13.05662z" stroke="none" fill="#00ffff"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="linecap_square">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:se="http://svg-edit.googlecode.com" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <linearGradient id="svg_8" x1="0.8" y1="1" x2="0.2" y2="1">
+          <stop offset="0" stop-color="#000000" stop-opacity="1"/>
+          <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <rect fill="url(#svg_8)" stroke="none" x="-18.51568" y="35.5974" width="117.46469" height="50.3728" id="svg_3" transform="rotate(-45, 40.2168, 60.7832)"/>
+        <path id="svg_1" d="m6.63133,95.07755l59.17514,-59.17514" stroke-width="3" stroke="#00ffff" fill="none"/>
+        <path id="svg_2" d="m51.62893,36.10742l13.05662,-13.05662l13.05661,13.05662l-13.05661,13.05662l-13.05662,-13.05662z" stroke="none" fill="#00ffff"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="linecap_round">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:se="http://svg-edit.googlecode.com">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <linearGradient y2="1" x2="0.2" y1="1" x1="0.8" id="svg_8">
+          <stop stop-opacity="1" stop-color="#000000" offset="0"/>
+          <stop stop-opacity="0" stop-color="#000000" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <path transform="rotate(-45, 41.5117, 59.4648)" id="svg_3" d="m-19.0679,34.2946l94.8359,0c36.499,-1.4142 33.67101,48.9569 0,50.3711l-94.8359,0l0,-50.3711z" stroke-width="2" stroke="#a0a0a0" fill="url(#svg_8)"/>
+        <path id="svg_1" d="m6.63133,95.07755l59.17515,-59.17515" stroke-width="3" stroke="#00ffff" fill="none"/>
+        <path id="svg_2" d="m51.62893,36.10742l13.05662,-13.05662l13.05661,13.05662l-13.05661,13.05662l-13.05662,-13.05662z" stroke="none" fill="#00ffff"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="linejoin_miter">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:se="http://svg-edit.googlecode.com">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <linearGradient y2="1" x2="0.2" y1="1" x1="0.8" id="svg_8">
+          <stop stop-opacity="1" stop-color="#000000" offset="0"/>
+          <stop stop-opacity="0" stop-color="#000000" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <path fill="none" stroke="url(#svg_8)" stroke-width="49" d="m-15,-35l75,85l-75,75" id="svg_6"/>
+        <path transform="rotate(90, 57.8925, 50.2519)" fill="#00ffff" stroke="none" d="m44.83592,50.25187l13.05661,-13.05663l13.05661,13.05663l-13.05661,13.05662l-13.05661,-13.05662z" id="svg_2"/>
+        <path id="svg_4" d="m-15,-35l75,85l-75,75" stroke-width="3" stroke="#00ffff" fill="none"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="linejoin_bevel">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:se="http://svg-edit.googlecode.com">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <linearGradient y2="1" x2="0.2" y1="1" x1="0.8" id="svg_8">
+          <stop stop-opacity="1" stop-color="#000000" offset="0"/>
+          <stop stop-opacity="0" stop-color="#000000" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <path stroke-linejoin="bevel" fill="none" stroke="url(#svg_8)" stroke-width="49" d="m-15,-35l75,85l-75,75" id="svg_6"/>
+        <path transform="rotate(90, 57.8925, 50.2519)" fill="#00ffff" stroke="none" d="m44.83592,50.25187l13.05661,-13.05663l13.05661,13.05663l-13.05661,13.05662l-13.05661,-13.05662z" id="svg_2"/>
+        <path id="svg_4" d="m-15,-35l75,85l-75,75" stroke-width="3" stroke="#00ffff" fill="none"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="linejoin_round">
+    <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:se="http://svg-edit.googlecode.com">
+      <!-- Created with SVG-edit - http://svg-edit.googlecode.com/ -->
+      <defs>
+        <linearGradient y2="1" x2="0.2" y1="1" x1="0.8" id="svg_8">
+          <stop stop-opacity="1" stop-color="#000000" offset="0"/>
+          <stop stop-opacity="0" stop-color="#000000" offset="1"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <path stroke-linejoin="round" fill="none" stroke="url(#svg_8)" stroke-width="49" d="m-15,-35l75,85l-75,75" id="svg_6"/>
+        <path transform="rotate(90, 57.8925, 50.2519)" fill="#00ffff" stroke="none" d="m44.83592,50.25187l13.05661,-13.05663l13.05661,13.05663l-13.05661,13.05662l-13.05661,-13.05662z" id="svg_2"/>
+        <path id="svg_4" d="m-15,-35l75,85l-75,75" stroke-width="3" stroke="#00ffff" fill="none"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="eye">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+      <defs>
+        <linearGradient y2="0.79688" x2="0.5625" y1="0.19141" x1="0.42969" id="svg_91">
+          <stop stop-opacity="1" stop-color="#d3a16b" offset="0"/>
+          <stop stop-opacity="1" stop-color="#a37c53" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path stroke="none" fill="url(#svg_91)" id="svg_9" d="m0.12852,8.18338c3.59931,-7.71208 13.19749,-7.36932 16.75236,0.08569c-3.02165,7.5407 -13.59741,7.66924 -16.75236,-0.08569z"/>
+      <path id="svg_76" stroke="none" fill="#ffffff" d="m0.33033,8.2557c3.5173,-4.97159 12.89675,-4.75063 16.37062,0.05524c-2.95279,4.86111 -13.28756,4.94397 -16.37062,-0.05524z"/>
+      <circle stroke="none" fill="#4f92c1" id="svg_88" r="3.08008" cy="7.71116" cx="8.45861"/>
+      <circle stroke="none" fill="#000000" id="svg_89" r="1.27539" cy="7.6539" cx="8.43159"/>
+    </svg>
+  </g>
+
+  
+  <g id="no_color">
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="24px" height="24px" viewBox="0 0 24 24" enable-background="new 0 0 24 24" xml:space="preserve">
+<rect x="0.938" y="1" fill="#FFFFFF" stroke="#000000" stroke-width="0.75" stroke-miterlimit="10" width="22.375" height="22.375"/>
+<line fill="none" stroke="#BE1E2D" stroke-miterlimit="10" x1="0.938" y1="23.375" x2="23.313" y2="1"/>
+</svg>
+  </g>
+  <!--<g id="no_color">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <line fill="none" stroke="#d40000" id="svg_90" y2="24" x2="24" y1="0" x1="0"/>
+      <line id="svg_92" fill="none" stroke="#d40000" y2="24" x2="0" y1="0" x1="24"/>
+    </svg>
+  </g>-->
+
+  <g id="ok">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient y2="0.65625" x2="0.94141" y1="0.43359" x1="0.42969" id="svg_106">
+          <stop stop-opacity="1" stop-color="#38ff45" offset="0"/>
+          <stop stop-opacity="1" stop-color="#127c0c" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path transform="rotate(45, 12, 10)" stroke="#005500" fill="url(#svg_106)" id="svg_101" d="m7.9,15.9l4.9,-0.05l0,-13.75l3.8,0l0,17.6l-8.7,0l0,-3.8z"/>
+    </svg>
+  </g>
+
+  <g id="cancel">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient y2="0.65625" x2="0.94141" y1="0.43359" x1="0.42969" id="svg_9">
+          <stop stop-opacity="1" stop-color="#ff3838" offset="0"/>
+          <stop stop-opacity="1" stop-color="#7a0c0c" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path stroke="#550000" fill="url(#svg_9)" id="svg_101" d="m2.10526,10.52632l7.36842,0l0,-7.36842l3.68421,0l0,7.36842l7.36842,0l0,3.68421l-7.36842,0l0,7.36842l-3.68421,0l0,-7.36842l-7.36842,0l0,-3.68421z" transform="rotate(45, 11.3, 12.3)"/>
+    </svg>
+  </g>
+
+  <g id="warning">
+    <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient y2="0.98047" x2="0.57813" y1="0.44922" x1="0.56641" id="svg_110">
+          <stop stop-opacity="1" stop-color="#ffff00" offset="0"/>
+          <stop stop-opacity="1" stop-color="#9e9e00" offset="1"/>
+        </linearGradient>
+      </defs>
+      <path d="m1.42857,21.55559l10.71429,-19.36489l10.71429,19.20352l-21.42857,0.16137z" id="svg_44" fill="url(#svg_110)" stroke="#916d1f" stroke-width="2"/>
+      <path stroke="none" fill="#000000" id="svg_103" d="m11.98371,14.68571c-0.57143,-3.82857 -1.82857,-6.4 0.11429,-6.4c2.11429,0 0.74286,2.57143 0.11429,6.4l-0.22857,0z"/>
+      <circle stroke="none" fill="#000000" id="svg_104" r="1.17578" cy="17.37143" cx="12.14308"/>
+    </svg>
+  </g>
+
+  <g id="node_delete">
+    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-width="2" id="svg_102" d="m4.1953,19.42128c15.49391,-15.53349 -0.21065,0.1581 15.61084,-15.57944" stroke="#8dd35f" fill="none"/>
+      <circle stroke-width="0.5" id="svg_121" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="4" cx="19.75"/>
+      <circle id="svg_123" stroke-width="0.5" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="19.40299" cx="4.0653"/>
+      <circle id="svg_7" stroke-width="0.5" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="11.625" cx="11.9375"/>
+      <g transform="rotate(-45.291072845458984 9.81157112121582,9.244086265563965) " id="svg_6">
+        <line stroke-linecap="round" id="svg_4" y2="9.45264" x2="15.14996" y1="9.3943" x1="4.47318" stroke-dasharray="null" stroke-width="2" stroke="#ff0000" fill="none"/>
+        <line stroke-linecap="round" id="svg_5" y2="14.46579" x2="9.66571" y1="4.02238" x1="9.7824" stroke-dasharray="null" stroke-width="2" stroke="#ff0000" fill="none"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="node_clone">
+    <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+      <path stroke-width="2" id="svg_102" d="m4.1953,19.42128c15.49391,-15.53349 -0.21065,0.1581 15.61084,-15.57944" stroke="#8dd35f" fill="none"/>
+      <circle stroke-width="0.5" id="svg_121" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="4" cx="19.75"/>
+      <circle id="svg_123" stroke-width="0.5" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="19.40299" cx="4.0653"/>
+      <circle id="svg_7" stroke-width="0.5" stroke="#0000ff" fill="#00ffff" r="2.26172" cy="11.625" cx="11.9375"/>
+      <line stroke-linecap="round" id="svg_5" y2="14.46579" x2="9.66571" y1="4.02238" x1="9.7824" stroke-dasharray="null" stroke-width="2" stroke="#0000ff" fill="#0000ff"/>
+      <line stroke-linecap="round" id="svg_4" y2="9.45264" x2="15.14996" y1="9.3943" x1="4.47318" stroke-dasharray="null" stroke-width="2" stroke="#0000ff" fill="#0000ff"/>
+    </svg>
+  </g>
+
+  <g id="globe_link">
+    <svg width="66" height="66" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="svg_8" spreadMethod="pad" cx="0.5" cy="0.32513">
+          <stop stop-color="#7791ef" stop-opacity="0.99219" offset="0"/>
+          <stop stop-color="#3c3cfc" offset="1"/>
+        </radialGradient>
+        <linearGradient id="svg_10" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#333333" stop-opacity="0.99609"/>
+          <stop offset="1" stop-opacity="0.99609" stop-color="#666666"/>
+        </linearGradient>
+      </defs>
+      <g>
+        <g opacity="0.8" id="svg_5">
+          <circle id="svg_1" r="27.90625" cy="33" cx="33" stroke-width="0" stroke="#AAAAAA" fill="url(#svg_8)"/>
+          <g id="svg_7">
+            <path d="m38.2478,36.06121c-0.43732,0 -0.87463,0 -1.31195,0c-0.43731,0 -0.87463,0 -2.6239,0c-0.87463,0 -1.74926,0 -2.18658,0c-0.43732,0 -2.19828,0.33684 -2.6239,0.43732c-0.95172,0.22467 -1.27098,0.48253 -1.74927,0.87463c-1.21939,0.99965 -1.44004,1.00272 -1.74926,1.31195c-0.30923,0.30923 -0.21265,0.79756 -0.43732,1.74926c-0.10048,0.42562 0.16736,0.90792 0,1.31195c-0.23668,0.57138 -0.43732,0.87463 -0.43732,1.74926c0,0.43732 0.12809,0.56541 0.43732,0.87463c0.30923,0.30923 0.12809,0.56541 0.43732,0.87463c0.30923,0.30923 1.32364,0.77415 1.74926,0.87463c0.95171,0.22467 0.69349,0.69349 1.31195,1.31195c0.30923,0.30923 0.90791,-0.16736 1.31195,0c0.57138,0.23668 0.56541,0.56541 0.87463,0.87463c0.30923,0.30923 0.56541,0.12809 0.87463,0.43732c0.61846,0.61846 -0.10048,1.32365 0,1.74926c0.22467,0.95171 0.43732,1.31195 0.43732,2.6239c0,0.87463 0,2.18658 0,3.06121c0,0.43732 0,1.31195 0,2.6239c0,0.43732 0.12809,1.00272 0.43732,1.31195c0.30922,0.30923 1.31195,0 1.74926,0c0.87463,0 1.31195,0 1.74927,0c0.43731,0 0.6065,-0.40129 1.74926,-0.87464c0.40403,-0.16736 0.74057,-0.20064 1.31195,-0.43732c0.40403,-0.16736 0.63795,-0.74057 0.87463,-1.31195c0.16736,-0.40403 0.15712,-2.20917 0.43732,-3.93585c0.22151,-1.36505 0.43732,-2.18658 0.43732,-2.6239c0,-0.43732 -0.12928,-0.88101 0,-2.18658c0.21973,-2.21904 0.43732,-3.49853 0.43732,-3.93585c0,-0.43732 0,-0.87463 0,-1.74927c0,-1.31195 0.16736,-1.78254 0,-2.18658c-0.23668,-0.57138 -1.00272,-0.56541 -1.31195,-0.87463c-0.30923,-0.30922 -0.43732,-0.43731 -1.74926,-1.74926l0,-0.87463l-0.43732,0l0,-0.43732" id="svg_2" stroke="#007f00" fill="#44b544" stroke-width="0"/>
+            <path d="m5.66773,37.0452c1.12973,-0.3645 0.87463,-0.2187 1.74927,-0.656c0.87463,-0.4373 1.34081,-0.8211 2.18658,-1.3119c1.36372,-0.7915 1.44002,-1.4401 1.74922,-1.7493c0.3093,-0.3092 0.1281,-0.5654 0.4374,-0.8746c0.6184,-0.6185 0.8746,-0.4374 1.7492,-1.312c0.8747,-0.8746 1.0027,-1.0027 1.312,-1.3119c0.6184,-0.6185 0.1281,-1.0028 0.4373,-1.312c0.3092,-0.3092 0,-0.8746 0,-1.3119c0,-0.4374 0,-1.312 0,-1.7493c0,-0.4373 0.2009,-1.7727 0,-2.6239c-0.2247,-0.9517 -0.1281,-1.4401 -0.4373,-1.7493c-0.3093,-0.3092 -0.7073,-1.3452 -0.8746,-1.7492c-0.2367,-0.5714 -0.8747,-0.8747 -0.8747,-1.312c0,-0.4373 -0.4373,-0.4373 -0.4373,-0.8746l0,-0.4374l-1.2026,-0.8746c-3.7901,5.8674 -6.81486,11.6253 -5.79446,21.2099l-0.00001,0z" id="svg_3" stroke="#007f00" fill="#44b544" stroke-width="0"/>
+            <path d="m52.2419,13.1021c-0.4373,0.4373 -1.3495,0.8398 -2.1866,1.0933c-3.0182,0.9138 -3.2212,2.2857 -3.4985,2.6239c-1.4137,1.7245 -2.4979,1.3039 -4.8105,1.7493c-0.4294,0.0827 -0.4373,0.4373 -0.8746,0.4373c-0.4373,0 -0.8746,0 -1.312,0c-0.4373,0 -1.3119,0 -1.7492,0c-0.4373,0 -1.3453,-0.27 -1.7493,-0.4373c-0.5714,-0.2367 -0.5654,-0.5654 -0.8746,-0.8747c-0.3092,-0.3092 -0.5654,-0.1281 -0.8746,-0.4373c-0.3093,-0.3092 -0.8747,0 -1.312,0c-0.4373,0 -0.9079,-0.1673 -1.3119,0c-0.5714,0.2367 -0.3033,1.0753 -0.8747,1.312c-0.404,0.1673 -0.1281,0.5654 -0.4373,0.8746c-0.3092,0.3092 -0.4373,0.4373 -0.4373,0.8746c0,0.4373 0,0.8747 0,1.312c0,0.4373 0.0333,0.7073 0.4373,0.8746c0.5714,0.2367 0.638,0.7406 0.8746,1.312c0.1674,0.404 0.4374,0.4373 0.4374,0.8746c0,0.4373 0,0.8746 0,1.3119c0,0.4374 -0.4374,0.4374 -0.8747,0.8747c-1.3119,1.3119 -1.9499,1.1779 -2.1865,1.7492c-0.1674,0.4041 -1.0753,0.3033 -1.312,0.8747c-0.1674,0.404 0,0.8746 0.4373,0.8746c0.4373,0 0.8746,0.4373 1.312,0.4373c0.4373,0 0.8746,-0.4373 1.3119,-0.4373c0.4373,0 0.5654,-0.1281 0.8746,-0.4373c0.6185,-0.6185 1.312,0 1.7493,0c0.4373,0 0.397,-0.6543 2.1866,-0.8747c0.434,-0.0534 2.8801,-0.2561 3.4985,-0.8746c0.3093,-0.3092 0.8343,-0.6543 2.6239,-0.8746c0.4341,-0.0535 0.8747,0 1.312,0c0.4373,0 0.8746,0.4373 0.8746,0.8746c0,0.4373 0.4373,0.4373 0.4373,0.8746c0,0.4374 0.5654,2.3147 0.8746,2.6239c0.3093,0.3093 0.1281,1.0028 0.4374,1.312c0.3092,0.3092 2.1095,2.8366 3.0612,3.0612c0.4256,0.1005 0.8215,0.2158 2.1866,0.4373c0.4316,0.0701 1.3119,0 1.7492,0c0.4373,0 0.8864,0.1005 1.312,0c0.9517,-0.2246 1.44,-0.5654 1.7492,-0.8746c0.3093,-0.3092 0.8747,-0.4373 1.312,-0.4373c0.4373,0 0.5654,-0.5654 0.8746,-0.8746c0.3092,-0.3093 0.8746,0 1.312,0l1.0933,-0.656c1.1661,-7.7259 -2.4782,-14.1399 -7.6531,-20.5539l0,0z" id="svg_4" stroke="#007f00" fill="#44b544" stroke-width="0"/>
+            <path id="svg_6" d="m10.0409,48.3061c2.1137,-0.2187 4.6647,-0.2187 6.3411,1.9679c1.1662,1.5306 1.239,3.7172 0.2186,4.5918c-2.4052,-0.8746 -5.0291,-2.6239 -6.5597,-6.5597l0,0z" stroke="#007f00" fill="#44b544" stroke-width="0"/>
+          </g>
+        </g>
+        <rect transform="rotate(45, 16.9336, 16.9375)" ry="9" rx="9" id="svg_9" height="19.32339" width="29.34293" y="7.27574" x="2.26257" stroke-width="5" stroke="url(#svg_10)" fill="none" stroke-linecap="round"/>
+        <rect id="svg_11" transform="rotate(45, 49.0664, 49.0625)" ry="9" rx="9" height="19.32339" width="29.34293" y="39.40074" x="34.39538" stroke-width="5" stroke="url(#svg_10)" fill="none" stroke-linecap="round"/>
+        <line id="svg_12" y2="45.75" x2="45.75" y1="20.25" x1="20.25" stroke-linecap="round" stroke-width="5" stroke="url(#svg_10)" fill="none"/>
+      </g>
+    </svg>
+  </g>
+
+  <g id="svg_eof"/>
+
+</svg>
